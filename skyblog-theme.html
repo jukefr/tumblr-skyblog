@@ -1,0 +1,2823 @@
+<!DOCTYPE html>
+<html lang="{select:Language}">
+<head>
+    {MobileAppHeaders}
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{Title}{block:TagPage} — #{Tag}{/block:TagPage}{block:SearchPage} — {SearchQuery}{/block:SearchPage}{block:PermalinkPage}{block:PostSummary} — {PostSummary}{/block:PostSummary}{/block:PermalinkPage}</title>
+    {block:Description}<meta name="description" content="{MetaDescription}">{/block:Description}
+    <link rel="shortcut icon" href="{Favicon}">
+    <link rel="apple-touch-icon-precomposed" href="{PortraitURL-128}">
+    <link rel="alternate" type="application/rss+xml" href="{RSS}">
+
+    {block:Hidden}
+    <!-- =================================================================
+         SKYBLOG RETRO THEME — TUMBLR CUSTOMIZER OPTIONS
+         Authentic 2005 skyblog.com & 2008 skyrock.com recreation
+         ================================================================= -->
+
+    <!-- Layout & Era -->
+    <meta name="select:Layout Era" content="era-2005" title="Skyblog 2005 Classic (2 cols, barre gauche)">
+    <meta name="select:Layout Era" content="era-2005-centered" title="Skyblog 2005 Centré (2 cols, centré)">
+    <meta name="select:Layout Era" content="era-2008-3col" title="Skyrock 2008 Habillage (3 colonnes)">
+    <meta name="select:Layout Era" content="era-2008-2col" title="Skyrock 2008 Classique (2 cols, centré)">
+
+    <!-- Iconic Skyblog Skin Presets ("Habillages") -->
+    <meta name="select:Habillage Preset" content="custom" title="Personnalisé (Défaut : Skyblog 2005 Noir &amp; Acier)">
+    <meta name="select:Habillage Preset" content="skyrock-blue" title="Skyrock Officiel (Bleu &amp; Blanc)">
+    <meta name="select:Habillage Preset" content="tpl14-purple" title="Skyblog 2005 Violet &amp; Or (tpl14)">
+    <meta name="select:Habillage Preset" content="emo-pink" title="Emo / Scene 2007 (Noir &amp; Rose Fluo)">
+    <meta name="select:Habillage Preset" content="kawaii-pink" title="Rose Bonbon (Pastel &amp; Fuchsia)">
+    <meta name="select:Habillage Preset" content="sky-clean" title="Skyblog Clean (Blanc &amp; Bleu Ciel)">
+    <meta name="select:Habillage Preset" content="matrix-green" title="Cyber / Matrix (Noir &amp; Vert Néon)">
+
+    <!-- Background Pattern Overlay -->
+    <meta name="select:Background Pattern" content="none" title="Aucun (Couleur unie ou image)">
+    <meta name="select:Background Pattern" content="checker" title="Damier Emo 2007">
+    <meta name="select:Background Pattern" content="stripes" title="Rayures Diagonales">
+    <meta name="select:Background Pattern" content="dots" title="Points Rétro">
+    <meta name="select:Background Pattern" content="stars" title="Étoiles / Paillettes">
+    <meta name="select:Background Pattern" content="grid" title="Grille Pixel">
+
+    <!-- Typography & Borders -->
+    <meta name="select:Font Family" content="verdana" title="Verdana (Skyblog 2005 Original)">
+    <meta name="select:Font Family" content="arial" title="Arial / Geneva (Skyrock 2008)">
+    <meta name="select:Font Family" content="tahoma" title="Tahoma">
+    <meta name="select:Font Family" content="trebuchet" title="Trebuchet MS">
+    <meta name="select:Font Family" content="comic" title="Comic Sans MS (100% Skyblog !)">
+    <meta name="select:Font Family" content="courier" title="Courier New">
+
+    <meta name="select:Font Size" content="11px" title="11px (Classique Skyblog)">
+    <meta name="select:Font Size" content="10px" title="10px (Original 2005 Ultra-Rétro)">
+    <meta name="select:Font Size" content="12px" title="12px (Confortable)">
+    <meta name="select:Font Size" content="13px" title="13px (Grand)">
+
+    <meta name="select:Border Style" content="solid" title="Solid (Classique)">
+    <meta name="select:Border Style" content="dashed" title="Dashed (Tirets 2007)">
+    <meta name="select:Border Style" content="dotted" title="Dotted (Pointillés)">
+    <meta name="select:Border Style" content="double" title="Double (Encadré rétro)">
+
+    <!-- Interface Language -->
+    <meta name="select:Language" content="fr" title="Français (Skyblog Authentique)">
+    <meta name="select:Language" content="en" title="English">
+
+    <!-- Custom Color Pickers (Used when Habillage Preset = Personnalisé) -->
+    <!-- Defaults match the authentic 2005 Skyblog tpl1.css palette -->
+    <meta name="color:Page Background" content="#333333">
+    <meta name="color:Sidebar Background" content="#000000">
+    <meta name="color:Article Background" content="#333333">
+    <meta name="color:Header And Bar Background" content="#000000">
+    <meta name="color:Border Color" content="#666666">
+    <meta name="color:Text Color" content="#cccccc">
+    <meta name="color:Sidebar Text" content="#ffffff">
+    <meta name="color:Title Bar Text" content="#ffffff">
+    <meta name="color:Link Color" content="#84adc5">
+    <meta name="color:Accent Color" content="#0066aa">
+
+    <!-- Custom Images -->
+    <meta name="image:Background" content="">
+    <meta name="image:Banner" content="">
+    <meta name="image:Music Cover" content="">
+
+    <!-- Feature Toggles -->
+    <meta name="if:Show Top Bar" content="1">
+    <meta name="if:Show Search Bar" content="1">
+    <meta name="if:Show Marquee" content="0">
+    <meta name="if:Show Avatar" content="1">
+    <meta name="if:Show Stats" content="1">
+    <meta name="if:Show Mini Profile" content="1">
+    <meta name="if:Show Music Widget" content="1">
+    <meta name="if:Show Friends Box" content="1">
+    <meta name="if:Show Tags Box" content="1">
+    <meta name="if:Show Cybercop Badge" content="1">
+    <meta name="if:Show Photo Frame" content="1">
+    <meta name="if:Show Photo Watermark" content="0">
+    <meta name="if:Rounded Corners" content="0">
+    <meta name="if:Tile Background" content="1">
+    <meta name="if:Fixed Background" content="0">
+    <meta name="if:Sparkle Cursor" content="0">
+    <meta name="if:Show Post Tags" content="1">
+    <meta name="if:Show Reblog Source" content="1">
+
+    <!-- Custom Text & Profile Info -->
+    <meta name="text:Top Logo Text" content="SKYBLOG">
+    <meta name="text:Top CTA Text" content="CREE TON SKYBLOG">
+    <meta name="text:Marquee Text" content="★ Bienvenue sur mon Skyblog !! Lâche tes coms !! 1 com = 2 coms rendus ★">
+    <meta name="text:Pseudo" content="">
+    <meta name="text:Creation Date" content="Lun. 13 février 2006">
+    <meta name="text:Last Update Date" content="">
+    <meta name="text:Profile Details" content="19 ans • Paris (75) • France">
+    <meta name="text:Profile Mood" content="♪ En train d'écouter du bon son...">
+    <meta name="text:Visits Count" content="14 826">
+    <meta name="text:Articles Count" content="42">
+    <meta name="text:Friends Count" content="128">
+    <meta name="text:Featured Tags" content="photos, musique, souvenirs, citations, perso">
+    <meta name="text:Music Artist" content="Daft Punk">
+    <meta name="text:Music Track" content="Digital Love (Discovery)">
+    <meta name="text:Music Link URL" content="">
+    <meta name="text:Friends List" content="lequipe-skyrock|https://www.tumblr.com, m-pokora|https://www.tumblr.com, x-sophia-x|https://www.tumblr.com, geek-inside|https://www.tumblr.com, piiixou-flash|https://www.tumblr.com">
+    {/block:Hidden}
+
+    {PostTypographyStyles}
+
+    <style>
+        /* =================================================================
+           1. THEME VARIABLES & HABILLAGE PRESETS
+           ================================================================= */
+        :root {
+            --sky-page-bg: {color:Page Background};
+            --sky-sidebar-bg: {color:Sidebar Background};
+            --sky-article-bg: {color:Article Background};
+            --sky-bar-bg: {color:Header And Bar Background};
+            --sky-border: {color:Border Color};
+            --sky-text: {color:Text Color};
+            --sky-sidebar-text: {color:Sidebar Text};
+            --sky-title-text: {color:Title Bar Text};
+            --sky-link: {color:Link Color};
+            --sky-accent: {color:Accent Color};
+            --sky-accent-text: #ffffff;
+            --sky-border-style: {select:Border Style};
+            --sky-font-size: {select:Font Size};
+            --sky-radius: 0px;
+            --sky-widget-bg: rgba(128, 128, 128, 0.12);
+            --sky-subtle-bg: rgba(128, 128, 128, 0.08);
+            --sky-pattern-color: rgba(255, 255, 255, 0.06);
+        }
+
+        /* Preset: Skyrock Officiel (Bleu & Blanc 2008) */
+        body.preset-skyrock-blue {
+            --sky-page-bg: #dbe6f2;
+            --sky-sidebar-bg: #f4f8fc;
+            --sky-article-bg: #ffffff;
+            --sky-bar-bg: #0066cc;
+            --sky-border: #8ab4de;
+            --sky-text: #222222;
+            --sky-sidebar-text: #222222;
+            --sky-title-text: #ffffff;
+            --sky-link: #0055aa;
+            --sky-accent: #ff6600;
+            --sky-widget-bg: #e7f0fa;
+            --sky-subtle-bg: #f1f6fc;
+            --sky-pattern-color: rgba(0, 102, 204, 0.09);
+        }
+
+        /* Preset: Skyblog 2005 Violet & Or (Authentic tpl14.css) */
+        body.preset-tpl14-purple {
+            --sky-page-bg: #000000;
+            --sky-sidebar-bg: #620062;
+            --sky-article-bg: #000000;
+            --sky-bar-bg: #cd30cd;
+            --sky-border: #9a9a9a;
+            --sky-text: #ffffff;
+            --sky-sidebar-text: #ffffff;
+            --sky-title-text: #ffffff;
+            --sky-link: #fecd67;
+            --sky-accent: #fecd67;
+            --sky-accent-text: #111111;
+            --sky-widget-bg: rgba(205, 48, 205, 0.22);
+            --sky-subtle-bg: rgba(205, 48, 205, 0.12);
+            --sky-pattern-color: rgba(205, 48, 205, 0.18);
+        }
+        body.preset-tpl14-purple #top {
+            background-color: #620062;
+        }
+
+        /* Preset: Emo / Scene 2007 (Noir & Rose Fluo) */
+        body.preset-emo-pink {
+            --sky-page-bg: #0a0a0a;
+            --sky-sidebar-bg: #111111;
+            --sky-article-bg: #161616;
+            --sky-bar-bg: #ff0088;
+            --sky-border: #ff0088;
+            --sky-text: #eaeaea;
+            --sky-sidebar-text: #f2f2f2;
+            --sky-title-text: #ffffff;
+            --sky-link: #ff66cc;
+            --sky-accent: #00e5ff;
+            --sky-accent-text: #0a0a0a;
+            --sky-widget-bg: #1f0a17;
+            --sky-subtle-bg: #1c1018;
+            --sky-pattern-color: rgba(255, 0, 136, 0.14);
+        }
+
+        /* Preset: Rose Bonbon (Pastel & Fuchsia) */
+        body.preset-kawaii-pink {
+            --sky-page-bg: #ffd6eb;
+            --sky-sidebar-bg: #fff2f8;
+            --sky-article-bg: #ffffff;
+            --sky-bar-bg: #ff5ca8;
+            --sky-border: #ff99cc;
+            --sky-text: #4a1a33;
+            --sky-sidebar-text: #4a1a33;
+            --sky-title-text: #ffffff;
+            --sky-link: #d60072;
+            --sky-accent: #ff2a8a;
+            --sky-widget-bg: #ffe4f1;
+            --sky-subtle-bg: #fff5fa;
+            --sky-pattern-color: rgba(255, 92, 168, 0.15);
+        }
+
+        /* Preset: Skyblog Clean (Blanc & Bleu Ciel) */
+        body.preset-sky-clean {
+            --sky-page-bg: #e8eef4;
+            --sky-sidebar-bg: #ffffff;
+            --sky-article-bg: #ffffff;
+            --sky-bar-bg: #2b82c9;
+            --sky-border: #b8c9d9;
+            --sky-text: #2a2f35;
+            --sky-sidebar-text: #2a2f35;
+            --sky-title-text: #ffffff;
+            --sky-link: #1c6cb0;
+            --sky-accent: #2b82c9;
+            --sky-widget-bg: #f2f6fa;
+            --sky-subtle-bg: #f6f9fc;
+            --sky-pattern-color: rgba(43, 130, 201, 0.08);
+        }
+
+        /* Preset: Cyber / Matrix (Noir & Vert Néon) */
+        body.preset-matrix-green {
+            --sky-page-bg: #020802;
+            --sky-sidebar-bg: #061206;
+            --sky-article-bg: #081408;
+            --sky-bar-bg: #006b24;
+            --sky-border: #00b83d;
+            --sky-text: #b8f5c4;
+            --sky-sidebar-text: #d6ffe0;
+            --sky-title-text: #e8ffed;
+            --sky-link: #00ff55;
+            --sky-accent: #00ff55;
+            --sky-accent-text: #021204;
+            --sky-widget-bg: #091f0c;
+            --sky-subtle-bg: #07190a;
+            --sky-pattern-color: rgba(0, 255, 85, 0.10);
+        }
+
+        /* Font Families */
+        body.font-verdana { font-family: Verdana, Arial, Helvetica, sans-serif; }
+        body.font-arial { font-family: Arial, Geneva, Helvetica, sans-serif; }
+        body.font-tahoma { font-family: Tahoma, Geneva, Verdana, sans-serif; }
+        body.font-trebuchet { font-family: "Trebuchet MS", Arial, Helvetica, sans-serif; }
+        body.font-comic { font-family: "Comic Sans MS", "Chalkboard SE", cursive, sans-serif; }
+        body.font-courier { font-family: "Courier New", Courier, monospace; }
+
+        /* Optional 2008 Rounded Corners */
+        body.rounded-on {
+            --sky-radius: 5px;
+        }
+
+        /* =================================================================
+           2. RESET & BASE RETRO TYPOGRAPHY
+           ================================================================= */
+        *, *::before, *::after {
+            box-sizing: border-box;
+        }
+
+        html, body {
+            margin: 0;
+            padding: 0;
+            min-height: 100%;
+        }
+
+        body {
+            background-color: var(--sky-page-bg);
+            color: var(--sky-text);
+            font-size: var(--sky-font-size);
+            line-height: 1.48;
+            overflow-x: hidden;
+            -webkit-font-smoothing: auto;
+        }
+
+        /* Retro CSS Background Patterns */
+        body.pattern-checker {
+            background-image:
+                linear-gradient(45deg, var(--sky-pattern-color) 25%, transparent 25%),
+                linear-gradient(-45deg, var(--sky-pattern-color) 25%, transparent 25%),
+                linear-gradient(45deg, transparent 75%, var(--sky-pattern-color) 75%),
+                linear-gradient(-45deg, transparent 75%, var(--sky-pattern-color) 75%);
+            background-size: 24px 24px;
+            background-position: 0 0, 0 12px, 12px -12px, -12px 0;
+        }
+        body.pattern-stripes {
+            background-image: repeating-linear-gradient(
+                -45deg,
+                var(--sky-pattern-color),
+                var(--sky-pattern-color) 6px,
+                transparent 6px,
+                transparent 14px
+            );
+        }
+        body.pattern-dots {
+            background-image: radial-gradient(var(--sky-pattern-color) 1.5px, transparent 1.5px);
+            background-size: 12px 12px;
+        }
+        body.pattern-stars {
+            background-image:
+                radial-gradient(2px 2px at 14px 18px, var(--sky-link), transparent),
+                radial-gradient(1.5px 1.5px at 42px 34px, var(--sky-title-text), transparent),
+                radial-gradient(2px 2px at 68px 12px, var(--sky-accent), transparent),
+                radial-gradient(1px 1px at 26px 56px, var(--sky-title-text), transparent),
+                radial-gradient(1.5px 1.5px at 80px 64px, var(--sky-link), transparent);
+            background-size: 96px 80px;
+        }
+        body.pattern-grid {
+            background-image:
+                linear-gradient(to right, var(--sky-pattern-color) 1px, transparent 1px),
+                linear-gradient(to bottom, var(--sky-pattern-color) 1px, transparent 1px);
+            background-size: 16px 16px;
+        }
+
+        /* Custom Uploaded Background Image */
+        {block:IfBackgroundImage}
+        body {
+            background-image: url('{image:Background}');
+            {block:IfTileBackground}
+            background-repeat: repeat;
+            background-size: auto;
+            {/block:IfTileBackground}
+            {block:IfNotTileBackground}
+            background-repeat: no-repeat;
+            background-position: center top;
+            background-size: cover;
+            {/block:IfNotTileBackground}
+            {block:IfFixedBackground}
+            background-attachment: fixed;
+            {/block:IfFixedBackground}
+        }
+        {/block:IfBackgroundImage}
+
+        a {
+            color: var(--sky-link);
+            text-decoration: underline;
+        }
+        a:hover {
+            text-decoration: none;
+        }
+        img {
+            border: 0;
+            max-width: 100%;
+            height: auto;
+        }
+        hr.sky-sep {
+            border: 0;
+            border-top: 1px dotted var(--sky-border);
+            margin: 7px 0;
+            opacity: 0.65;
+        }
+
+        /* =================================================================
+           3. TOP BAR — 2005 SKYBLOG (#top) & 2008 SKYROCK (#header-2008)
+           ================================================================= */
+        #top {
+            min-height: 71px;
+            background-color: var(--sky-bar-bg);
+            border-bottom: 1px solid var(--sky-border);
+            color: var(--sky-title-text);
+            position: relative;
+            z-index: 20;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            padding: 4px 140px 4px 10px; /* Right room for Tumblr controls iframe */
+            gap: 10px;
+        }
+
+        /* 2008 Era Topbar styling */
+        body.era-2008-3col #top,
+        body.era-2008-2col #top {
+            min-height: 46px;
+            padding: 6px 140px 6px 16px;
+            background-image: linear-gradient(to bottom, rgba(255,255,255,0.16) 0%, rgba(255,255,255,0.03) 48%, rgba(0,0,0,0.18) 52%, rgba(0,0,0,0.06) 100%);
+        }
+
+        #link-top-left {
+            display: flex;
+            align-items: center;
+            flex-shrink: 0;
+        }
+        #link-top-left a {
+            text-decoration: none;
+            display: inline-flex;
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 2px;
+        }
+
+        /* Hand-crafted 2005 Skyblog Graffiti Star Emblem */
+        .skyblog-emblem {
+            display: inline-flex;
+            flex-direction: column;
+            align-items: flex-start;
+            line-height: 1;
+        }
+        .skyblog-logo-svg {
+            display: block;
+            height: 44px;
+            width: auto;
+        }
+        body.era-2008-3col .skyblog-logo-svg,
+        body.era-2008-2col .skyblog-logo-svg {
+            height: 34px;
+        }
+        .skyblog-cta-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            margin-left: 16px;
+            margin-top: -4px;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 9px;
+            font-weight: 900;
+            letter-spacing: 0.7px;
+            text-transform: uppercase;
+            color: #ffffff;
+            text-shadow: 1px 1px 0 #000, -1px -1px 0 #000, 1px -1px 0 #000, -1px 1px 0 #000;
+        }
+        .skyblog-cta-arrow {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 17px;
+            height: 17px;
+            border-radius: 50%;
+            background: radial-gradient(circle at 35% 30%, #bdbdbd 0%, #666666 60%, #222222 100%);
+            border: 1px solid #000000;
+            box-shadow: inset 0 1px 1px rgba(255,255,255,0.6);
+        }
+        body.era-2008-3col .skyblog-cta-pill,
+        body.era-2008-2col .skyblog-cta-pill {
+            display: none;
+        }
+
+        /* Optional Custom Uploaded Top Banner */
+        #top-banner-slot {
+            flex: 1 1 auto;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-width: 180px;
+        }
+        #top-banner-slot img.custom-top-banner {
+            max-height: 62px;
+            width: auto;
+            border: 1px solid var(--sky-border);
+            display: block;
+        }
+
+        /* Topbar Quick Info & Search (2005 subtle right / 2008 menubp) */
+        .top-right-tools {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+        .sky-url-badge {
+            font-family: Verdana, Arial, sans-serif;
+            font-size: 10px;
+            padding: 3px 7px;
+            background: rgba(0, 0, 0, 0.35);
+            border: 1px solid rgba(255, 255, 255, 0.25);
+            color: var(--sky-title-text);
+            white-space: nowrap;
+        }
+        .sky-search-form {
+            display: inline-flex;
+            align-items: center;
+            gap: 3px;
+            margin: 0;
+        }
+        .sky-search-form input[type="text"] {
+            width: 145px;
+            padding: 2px 5px;
+            font-family: Verdana, Arial, sans-serif;
+            font-size: 10px;
+            background: #ffffff;
+            color: #111111;
+            border: 1px solid var(--sky-border);
+            outline: none;
+        }
+        .sky-search-form button {
+            padding: 2px 7px;
+            font-family: Verdana, Arial, sans-serif;
+            font-size: 10px;
+            font-weight: bold;
+            background: var(--sky-accent);
+            color: var(--sky-accent-text);
+            border: 1px solid rgba(0, 0, 0, 0.35);
+            cursor: pointer;
+        }
+        .sky-search-form button:hover {
+            filter: brightness(1.15);
+        }
+
+        /* 2008 Skyrock Sub-Menu Bar (#menubp) */
+        #menubp {
+            display: none;
+            max-width: 986px;
+            margin: 0 auto 8px;
+            background: rgba(24, 24, 24, 0.88);
+            border: 1px solid var(--sky-border);
+            border-top: 0;
+            border-radius: 0 0 5px 5px;
+            padding: 5px 10px;
+            color: #ffffff;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 11px;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+        body.era-2008-3col #menubp,
+        body.era-2008-2col #menubp {
+            display: flex;
+        }
+        body.era-2008-2col #menubp {
+            max-width: 812px;
+        }
+        #menubp ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 4px;
+        }
+        #menubp li a {
+            color: #e4e4e4;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 2px 5px;
+        }
+        #menubp li a:hover {
+            color: #ffffff;
+            text-decoration: underline;
+        }
+        #menubp .sep {
+            color: #777777;
+        }
+
+        /* Optional Retro Scrolling Marquee */
+        #sky-marquee {
+            background-color: var(--sky-sidebar-bg);
+            color: var(--sky-link);
+            border-bottom: 1px var(--sky-border-style) var(--sky-border);
+            overflow: hidden;
+            white-space: nowrap;
+            padding: 3px 0;
+            font-size: 10px;
+            font-weight: bold;
+        }
+        #sky-marquee .marquee-track {
+            display: inline-block;
+            padding-left: 100%;
+            animation: skyMarquee 22s linear infinite;
+        }
+        #sky-marquee:hover .marquee-track {
+            animation-play-state: paused;
+        }
+        @keyframes skyMarquee {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-100%); }
+        }
+
+        /* =================================================================
+           4. MASTER PAGE LAYOUTS (2005 CLASSIC vs 2008 3-COL vs CENTERED)
+           ================================================================= */
+
+        /* Default: Skyblog 2005 Classic (full-height left stripe + 620px feed) */
+        #main {
+            display: flex;
+            align-items: stretch;
+            min-height: calc(100vh - 72px);
+            width: 100%;
+        }
+
+        #coleft {
+            width: 180px;
+            flex: 0 0 180px;
+            background-color: var(--sky-sidebar-bg);
+            border-right: 1px var(--sky-border-style) var(--sky-border);
+            color: var(--sky-sidebar-text);
+            padding: 14px 8px 20px;
+            overflow: hidden;
+            word-wrap: break-word;
+        }
+
+        #center-col {
+            flex: 1 1 auto;
+            padding: 20px 20px 30px 24px;
+            min-width: 0;
+        }
+
+        #blogcontent {
+            width: 620px;
+            max-width: 100%;
+        }
+
+        /* Right Sidebar: hidden in 2-column layouts (its widgets appear in left sidebar instead) */
+        #barright {
+            display: none;
+        }
+
+        /* Layout: Skyblog 2005 Centered (2 cols centered on patterned page) */
+        body.era-2005-centered #main {
+            max-width: 824px;
+            margin: 14px auto 24px;
+            min-height: auto;
+            align-items: flex-start;
+            gap: 16px;
+            padding: 0 10px;
+        }
+        body.era-2005-centered #coleft {
+            border: 1px var(--sky-border-style) var(--sky-border);
+            border-radius: var(--sky-radius);
+            padding: 10px 8px 16px;
+        }
+        body.era-2005-centered #center-col {
+            padding: 0;
+            flex: 0 1 620px;
+        }
+
+        /* Layout: Skyrock 2008 3-Column Habillage (180px | 620px | 172px) */
+        body.era-2008-3col #main {
+            max-width: 990px;
+            margin: 8px auto 24px;
+            min-height: auto;
+            align-items: flex-start;
+            gap: 8px;
+            padding: 0 4px;
+        }
+        body.era-2008-3col #coleft {
+            width: 178px;
+            flex: 0 0 178px;
+            background: transparent;
+            border: 0;
+            padding: 0;
+        }
+        body.era-2008-3col #barleft {
+            background-color: var(--sky-sidebar-bg);
+            border: 1px var(--sky-border-style) var(--sky-border);
+            border-radius: 0 0 var(--sky-radius) var(--sky-radius);
+            padding: 8px;
+        }
+        body.era-2008-3col #center-col {
+            padding: 0;
+            flex: 0 1 620px;
+        }
+        body.era-2008-3col #barright {
+            display: block;
+            width: 174px;
+            flex: 0 0 174px;
+            background-color: var(--sky-sidebar-bg);
+            border: 1px var(--sky-border-style) var(--sky-border);
+            border-radius: var(--sky-radius);
+            color: var(--sky-sidebar-text);
+            padding: 8px;
+            overflow: hidden;
+            word-wrap: break-word;
+        }
+        /* Hide duplicate inline widgets inside left sidebar when 3-column right sidebar is active */
+        body.era-2008-3col .left-only-widgets {
+            display: none;
+        }
+
+        /* Layout: Skyrock 2008 2-Column Centered */
+        body.era-2008-2col #main {
+            max-width: 814px;
+            margin: 8px auto 24px;
+            min-height: auto;
+            align-items: flex-start;
+            gap: 10px;
+            padding: 0 4px;
+        }
+        body.era-2008-2col #coleft {
+            width: 178px;
+            flex: 0 0 178px;
+            background: transparent;
+            border: 0;
+            padding: 0;
+        }
+        body.era-2008-2col #barleft {
+            background-color: var(--sky-sidebar-bg);
+            border: 1px var(--sky-border-style) var(--sky-border);
+            border-radius: 0 0 var(--sky-radius) var(--sky-radius);
+            padding: 8px;
+        }
+        body.era-2008-2col #center-col {
+            padding: 0;
+            flex: 0 1 620px;
+        }
+
+        /* =================================================================
+           5. 2008 FOLDER TABS (#switchitem: Blog | Profil)
+           ================================================================= */
+        #switchitem {
+            display: none;
+            height: 26px;
+            overflow: visible;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        body.era-2008-3col #switchitem,
+        body.era-2008-2col #switchitem {
+            display: flex;
+            align-items: flex-end;
+        }
+        #currentbp {
+            flex: 1 1 auto;
+            position: relative;
+            z-index: 2;
+            margin-bottom: -1px;
+        }
+        #changebp {
+            flex: 0 0 56px;
+        }
+        #currentbp a,
+        #changebp a {
+            display: block;
+            text-align: center;
+            text-decoration: none;
+            font-weight: bold;
+            border: 1px var(--sky-border-style) var(--sky-border);
+            border-bottom: 0;
+            border-radius: 5px 5px 0 0;
+        }
+        #currentbp a {
+            background-color: var(--sky-sidebar-bg);
+            color: var(--sky-link);
+            font-size: 11px;
+            padding: 4px 6px 4px;
+        }
+        #changebp a {
+            background-color: var(--sky-bar-bg);
+            color: var(--sky-title-text);
+            font-size: 10px;
+            padding: 3px 4px 2px;
+            border-left: 0;
+            opacity: 0.85;
+        }
+        #changebp a:hover {
+            opacity: 1;
+            text-decoration: underline;
+        }
+
+        /* =================================================================
+           6. SIDEBAR MODULES (WHOIS, ACTIONS, PROFILE, STATS, MUSIC, AMIS)
+           ================================================================= */
+        .sb-section {
+            margin-bottom: 8px;
+        }
+        .sb-label {
+            font-size: 1em;
+            font-weight: bold;
+            margin: 0 0 3px;
+            padding: 0;
+            color: inherit;
+        }
+        .sb-heading-bar {
+            background-color: var(--sky-bar-bg);
+            color: var(--sky-title-text);
+            font-size: 1em;
+            font-weight: bold;
+            text-align: center;
+            padding: 3px 5px;
+            margin: 0 0 6px;
+            border: 1px solid var(--sky-border);
+            border-radius: var(--sky-radius);
+        }
+        .sb-avatar-wrap {
+            text-align: center;
+            margin: 8px 0;
+        }
+        .sb-avatar-wrap img {
+            width: 112px;
+            height: 112px;
+            object-fit: cover;
+            border: 2px solid var(--sky-border);
+            background: #111;
+            padding: 2px;
+            display: inline-block;
+        }
+        .sb-blog-name {
+            font-weight: bold;
+            word-break: break-word;
+            margin-bottom: 2px;
+        }
+        .sb-blog-name a {
+            text-decoration: none;
+        }
+        .sb-blog-name a:hover {
+            text-decoration: underline;
+        }
+        .sb-desc {
+            margin: 3px 0 0;
+            font-size: 0.96em;
+            line-height: 1.42;
+            word-break: break-word;
+        }
+        .sb-desc p {
+            margin: 0 0 5px;
+        }
+        .sb-desc p:last-child {
+            margin-bottom: 0;
+        }
+
+        /* Action Links List (.liste-actions) */
+        ul.liste-actions {
+            list-style: none;
+            margin: 6px 0;
+            padding: 0;
+        }
+        ul.liste-actions li {
+            border-bottom: 1px dotted var(--sky-border);
+            padding: 4px 2px;
+        }
+        ul.liste-actions li:last-child {
+            border-bottom: 0;
+        }
+        ul.liste-actions a {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 0.96em;
+        }
+        ul.liste-actions a:hover {
+            text-decoration: underline;
+        }
+        .sky-ico {
+            width: 13px;
+            height: 13px;
+            flex-shrink: 0;
+            display: inline-block;
+            vertical-align: middle;
+        }
+
+        /* Mini Profile Card (#blogprofil) */
+        .mini-profil-box {
+            background-color: var(--sky-widget-bg);
+            border: 1px var(--sky-border-style) var(--sky-border);
+            border-radius: var(--sky-radius);
+            padding: 6px;
+            margin: 8px 0;
+            text-align: center;
+        }
+        .mini-profil-box .mp-details {
+            font-size: 0.92em;
+            margin: 3px 0;
+            opacity: 0.92;
+        }
+        .mini-profil-box .mp-mood {
+            font-style: italic;
+            font-size: 0.9em;
+            margin-top: 4px;
+            padding-top: 4px;
+            border-top: 1px dotted var(--sky-border);
+        }
+
+        /* Infos / Stats List (#bloginfo) */
+        ul.sky-stats-list {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            font-size: 0.95em;
+        }
+        ul.sky-stats-list li {
+            padding: 2px 0;
+            line-height: 1.38;
+        }
+        ul.sky-stats-list li strong {
+            color: var(--sky-link);
+        }
+
+        /* 2008 Music Widget ("Son morceau préféré") */
+        .music-widget-box {
+            background-color: var(--sky-widget-bg);
+            border: 1px var(--sky-border-style) var(--sky-border);
+            border-radius: var(--sky-radius);
+            padding: 7px 6px;
+            margin: 10px 0;
+            text-align: center;
+        }
+        .music-cover-frame {
+            width: 74px;
+            height: 74px;
+            margin: 4px auto 6px;
+            border: 1px solid var(--sky-border);
+            background: #111;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+        .music-cover-frame img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .music-artist {
+            font-weight: bold;
+            margin: 2px 0;
+        }
+        .music-track {
+            font-size: 0.92em;
+            opacity: 0.9;
+            margin: 0 0 6px;
+        }
+        .music-play-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            padding: 2px 9px;
+            background-color: var(--sky-bar-bg);
+            color: var(--sky-title-text) !important;
+            border: 1px solid var(--sky-border);
+            border-radius: var(--sky-radius);
+            text-decoration: none !important;
+            font-size: 0.92em;
+            font-weight: bold;
+        }
+        .music-play-btn:hover {
+            background-color: var(--sky-accent);
+            color: var(--sky-accent-text) !important;
+        }
+        .music-brand {
+            margin-top: 5px;
+            font-size: 9px;
+            opacity: 0.72;
+            letter-spacing: 0.4px;
+        }
+
+        /* Friends / Favorite Skyblogs List (#amis) */
+        ul.friends-list {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+        ul.friends-list li {
+            padding: 2px 0;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+        ul.friends-list li::before {
+            content: "» ";
+            color: var(--sky-accent);
+            font-weight: bold;
+        }
+
+        /* Hotspots / Featured Tags Box (Authentic 2005 .hotspots) */
+        .hotspots-box {
+            border: 1px var(--sky-border-style) var(--sky-border);
+            border-radius: var(--sky-radius);
+            margin: 10px 0;
+            background-color: var(--sky-subtle-bg);
+        }
+        .hotspots-box .hotspots-title {
+            background-color: var(--sky-bar-bg);
+            color: var(--sky-title-text);
+            text-align: center;
+            font-weight: bold;
+            padding: 2px 4px;
+            border-bottom: 1px solid var(--sky-border);
+        }
+        .hotspots-tags {
+            padding: 5px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 4px 6px;
+        }
+        .hotspots-tags a {
+            font-size: 0.94em;
+        }
+
+        /* Cybercop Retro Badge */
+        #cybercop {
+            margin-top: 12px;
+            text-align: center;
+        }
+        .cybercop-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            padding: 3px 8px;
+            background: linear-gradient(to bottom, #2c3e55 0%, #152130 100%);
+            border: 1px solid #6c89ad;
+            color: #ffffff !important;
+            text-decoration: none !important;
+            font-family: Verdana, Arial, sans-serif;
+            font-size: 9px;
+            font-weight: bold;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+            box-shadow: inset 0 1px 0 rgba(255,255,255,0.25);
+        }
+        .cybercop-badge:hover {
+            filter: brightness(1.15);
+        }
+
+        /* =================================================================
+           7. PAGE HEADER BANNERS (TAG PAGE / SEARCH PAGE / DAY PAGE / ETC.)
+           ================================================================= */
+        .sky-context-banner {
+            background-color: var(--sky-article-bg);
+            border: 1px var(--sky-border-style) var(--sky-border);
+            border-radius: var(--sky-radius);
+            margin-bottom: 16px;
+            overflow: hidden;
+        }
+        .sky-context-banner .ctx-bar {
+            background-color: var(--sky-bar-bg);
+            color: var(--sky-title-text);
+            padding: 4px 10px;
+            font-weight: bold;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .sky-context-banner .ctx-body {
+            padding: 10px 14px;
+        }
+
+        /* =================================================================
+           8. AUTHENTIC SKYBLOG ARTICLE CARDS (.article-box)
+           ================================================================= */
+        article.article-box {
+            width: 100%;
+            background-color: var(--sky-article-bg);
+            border: 1px var(--sky-border-style) var(--sky-border);
+            border-radius: var(--sky-radius);
+            margin-bottom: 20px;
+            overflow: hidden;
+        }
+
+        /* Top Title Bar & Bottom Date Bar (.article-top-bottom) */
+        .article-top-bottom {
+            background-color: var(--sky-bar-bg);
+            color: var(--sky-title-text);
+            padding: 4px 10px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+        .article-top-bottom a {
+            color: var(--sky-title-text);
+            text-decoration: none;
+        }
+        .article-top-bottom a:hover {
+            text-decoration: underline;
+        }
+        .article-top-bottom.titre {
+            border-bottom: 1px solid var(--sky-border);
+            font-weight: bold;
+            font-size: 1.08em;
+        }
+        .article-top-bottom.titre h2 {
+            margin: 0;
+            padding: 0;
+            font-size: 1em;
+            font-weight: bold;
+            line-height: 1.35;
+        }
+        .pinned-badge {
+            display: inline-block;
+            background: var(--sky-accent);
+            color: var(--sky-accent-text);
+            font-size: 9px;
+            font-weight: bold;
+            padding: 1px 6px;
+            text-transform: uppercase;
+            border: 1px solid rgba(0, 0, 0, 0.25);
+        }
+        .article-top-bottom.dates {
+            border-top: 1px solid var(--sky-border);
+            font-size: 0.94em;
+        }
+        .article-top-bottom.dates .date-anchor {
+            font-weight: bold;
+            margin-right: 4px;
+            color: var(--sky-title-text);
+            opacity: 0.85;
+        }
+        .article-top-bottom.dates .date-right a {
+            color: var(--sky-title-text);
+            text-decoration: underline;
+            font-weight: bold;
+        }
+        .article-top-bottom.dates .date-right a:hover {
+            text-decoration: none;
+        }
+
+        /* Article Body (.article-body) */
+        .article-body {
+            padding: 14px 24px 10px;
+            color: var(--sky-text);
+            word-wrap: break-word;
+            overflow-wrap: break-word;
+        }
+        .article-body p {
+            margin: 0 0 10px;
+        }
+        .article-body p:last-child {
+            margin-bottom: 0;
+        }
+        .article-body h1,
+        .article-body h2,
+        .article-body h3 {
+            margin: 8px 0 6px;
+            color: var(--sky-link);
+        }
+        .article-body blockquote {
+            margin: 8px 0 8px 6px;
+            padding: 4px 0 4px 10px;
+            border-left: 2px solid var(--sky-border);
+        }
+        .article-body pre,
+        .article-body code {
+            font-family: "Courier New", Courier, monospace;
+            background: var(--sky-widget-bg);
+            padding: 1px 4px;
+            font-size: 0.95em;
+        }
+        .article-body pre {
+            padding: 8px;
+            overflow-x: auto;
+            border: 1px dotted var(--sky-border);
+        }
+
+        /* Media & Classic Skyblog Photo Framing */
+        .sky-media-center {
+            text-align: center;
+            margin: 0 auto 12px;
+            position: relative;
+        }
+        .sky-photo-wrap {
+            display: inline-block;
+            position: relative;
+            max-width: 100%;
+            line-height: 0;
+        }
+        body.photo-frame-on .sky-photo-wrap img,
+        body.photo-frame-on figure.tmblr-full img {
+            border: 2px solid #ffffff;
+            outline: 1px solid var(--sky-border);
+            background: #ffffff;
+        }
+        .sky-photo-wrap img {
+            display: block;
+            max-width: 100%;
+            height: auto;
+            margin: 0 auto;
+        }
+
+        /* Optional Authentic Skyblog Watermark (© pseudo.skyblog.com) */
+        .sky-watermark {
+            display: none;
+            position: absolute;
+            right: 6px;
+            bottom: 6px;
+            background: rgba(0, 0, 0, 0.58);
+            color: #ffffff;
+            font-family: Verdana, Arial, sans-serif;
+            font-size: 9px;
+            font-weight: bold;
+            padding: 1px 5px;
+            line-height: 1.3;
+            pointer-events: none;
+            letter-spacing: 0.3px;
+            text-shadow: 1px 1px 0 #000;
+        }
+        body.watermark-on .sky-watermark {
+            display: block;
+        }
+
+        /* Modern Tumblr NPF (Neue Post Format) Full Support */
+        .article-body figure.tmblr-full {
+            margin: 8px auto 12px;
+            padding: 0;
+            text-align: center;
+            max-width: 100%;
+            position: relative;
+        }
+        .article-body figure.tmblr-full img,
+        .article-body figure.tmblr-full video {
+            max-width: 100% !important;
+            height: auto !important;
+            display: block;
+            margin: 0 auto;
+        }
+        .article-body .npf_row {
+            display: flex !important;
+            flex-direction: row !important;
+            gap: 6px;
+            margin: 8px 0 !important;
+            width: 100% !important;
+        }
+        .article-body .npf_row .npf_col {
+            flex: 1 1 0 !important;
+            min-width: 0;
+        }
+        .article-body .npf_row figure.tmblr-full {
+            margin: 0 !important;
+            height: 100%;
+        }
+        .article-body .npf_row figure.tmblr-full img {
+            width: 100% !important;
+            height: 100% !important;
+            object-fit: cover;
+        }
+        .article-body .npf_quote {
+            font-family: Georgia, "Times New Roman", serif;
+            font-size: 1.3em;
+            font-style: italic;
+            border-left: 3px solid var(--sky-accent);
+            padding: 6px 12px;
+            margin: 8px 0;
+            background: var(--sky-subtle-bg);
+        }
+        .article-body .npf_chat {
+            font-family: "Courier New", Courier, monospace;
+            background: var(--sky-subtle-bg);
+            padding: 4px 8px;
+            border-left: 2px solid var(--sky-border);
+            margin: 4px 0;
+        }
+        .article-body .npf-link-block {
+            border: 1px var(--sky-border-style) var(--sky-border);
+            background: var(--sky-widget-bg);
+            margin: 8px 0;
+            overflow: hidden;
+        }
+        .article-body .npf-link-block a {
+            display: block;
+            padding: 8px 10px;
+            text-decoration: none;
+        }
+        .article-body .npf-link-block .title {
+            font-weight: bold;
+            font-size: 1.08em;
+            margin-bottom: 4px;
+            color: var(--sky-link);
+        }
+        .article-body .npf-link-block .bottom {
+            color: var(--sky-text);
+            font-size: 0.94em;
+        }
+        .article-body .tmblr-attribution {
+            font-size: 0.9em;
+            opacity: 0.85;
+            margin-top: 4px;
+        }
+        .article-body a.read_more {
+            display: inline-block;
+            margin-top: 6px;
+            padding: 2px 8px;
+            background: var(--sky-bar-bg);
+            color: var(--sky-title-text);
+            border: 1px solid var(--sky-border);
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .article-body a.read_more:hover {
+            background: var(--sky-accent);
+        }
+
+        /* Legacy Quote Post */
+        .sky-quote-box {
+            background: var(--sky-subtle-bg);
+            border: 1px dotted var(--sky-border);
+            border-left: 3px solid var(--sky-accent);
+            padding: 12px 14px;
+            margin-bottom: 6px;
+        }
+        .sky-quote-text {
+            font-family: Georgia, "Times New Roman", serif;
+            font-size: 1.32em;
+            font-style: italic;
+            margin: 0;
+            border: 0 !important;
+            padding: 0 !important;
+        }
+        .sky-quote-source {
+            text-align: right;
+            margin-top: 8px;
+            font-weight: bold;
+            font-size: 0.95em;
+        }
+
+        /* Legacy Link Post */
+        .sky-link-card {
+            border: 1px var(--sky-border-style) var(--sky-border);
+            background: var(--sky-widget-bg);
+            margin-bottom: 10px;
+            overflow: hidden;
+        }
+        .sky-link-card a.sky-link-anchor {
+            display: block;
+            padding: 10px 12px;
+            text-decoration: none;
+        }
+        .sky-link-card a.sky-link-anchor:hover {
+            background: var(--sky-subtle-bg);
+        }
+        .sky-link-thumb img {
+            width: 100%;
+            max-height: 260px;
+            object-fit: cover;
+            display: block;
+            border-bottom: 1px solid var(--sky-border);
+        }
+        .sky-link-host {
+            font-size: 0.88em;
+            text-transform: uppercase;
+            opacity: 0.8;
+            color: var(--sky-text);
+        }
+        .sky-link-title {
+            font-size: 1.15em;
+            font-weight: bold;
+            color: var(--sky-link);
+            margin: 3px 0;
+        }
+        .sky-link-excerpt {
+            color: var(--sky-text);
+            margin-top: 4px;
+        }
+
+        /* Legacy Chat Post (MSN / Skyblog Dialogue Style) */
+        ul.sky-chat-list {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            border: 1px solid var(--sky-border);
+        }
+        ul.sky-chat-list li {
+            padding: 5px 9px;
+            border-bottom: 1px dotted var(--sky-border);
+        }
+        ul.sky-chat-list li:last-child {
+            border-bottom: 0;
+        }
+        ul.sky-chat-list li.chat-even {
+            background: var(--sky-subtle-bg);
+        }
+        ul.sky-chat-list .chat-label {
+            font-weight: bold;
+            color: var(--sky-link);
+            margin-right: 4px;
+        }
+
+        /* Legacy Audio & Video Containers */
+        .sky-audio-wrap,
+        .sky-video-wrap {
+            margin: 0 auto 10px;
+            text-align: center;
+            max-width: 100%;
+            overflow: hidden;
+        }
+        .sky-audio-wrap iframe,
+        .sky-video-wrap iframe,
+        .sky-video-wrap video {
+            max-width: 100% !important;
+        }
+
+        /* Ask / Answer Posts (Styled like Skyblog Visitor Message + Reply) */
+        .sky-ask-box {
+            border: 1px dotted var(--sky-border);
+            background: var(--sky-widget-bg);
+            padding: 8px 10px;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+        }
+        .sky-ask-avatar {
+            width: 38px;
+            height: 38px;
+            border: 1px solid var(--sky-border);
+            flex-shrink: 0;
+            object-fit: cover;
+        }
+        .sky-ask-content {
+            flex: 1 1 auto;
+            min-width: 0;
+        }
+        .sky-ask-meta {
+            font-weight: bold;
+            color: var(--sky-link);
+            margin-bottom: 4px;
+        }
+        .sky-answer-box {
+            padding: 4px 2px 2px;
+        }
+
+        /* Reblog Trail (Authentic Skyblog Quoted Comment Cascade) */
+        .reblog-list {
+            margin-top: 8px;
+        }
+        .reblog-item {
+            padding: 7px 0;
+            border-top: 1px dotted var(--sky-border);
+        }
+        .reblog-item:first-child {
+            border-top: 0;
+            padding-top: 0;
+        }
+        .reblog-header {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            margin-bottom: 5px;
+            font-weight: bold;
+            font-size: 0.96em;
+        }
+        .reblog-avatar {
+            width: 18px;
+            height: 18px;
+            border: 1px solid var(--sky-border);
+            object-fit: cover;
+            display: block;
+        }
+        .reblog-user-deactivated {
+            opacity: 0.65;
+            text-decoration: line-through;
+        }
+        .reblog-body {
+            padding-left: 2px;
+        }
+
+        /* Content Source & Tags Strip */
+        .article-meta-extra {
+            padding: 4px 24px 2px;
+            font-size: 0.92em;
+            opacity: 0.9;
+        }
+        .article-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 3px 7px;
+            align-items: center;
+        }
+        .article-tags .tags-lbl {
+            font-weight: bold;
+        }
+
+        /* Authentic Skyblog Centered Action / Comments Bar (.commentaire) */
+        .commentaire {
+            text-align: center;
+            padding: 7px 10px 8px;
+            clear: both;
+            font-size: 0.98em;
+            color: var(--sky-text);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 4px 8px;
+        }
+        .commentaire-group {
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            white-space: nowrap;
+        }
+        .kiff-control {
+            display: inline-flex;
+            align-items: center;
+            gap: 3px;
+            vertical-align: middle;
+        }
+        .kiff-control .like_button {
+            display: inline-flex !important;
+            align-items: center;
+            vertical-align: middle;
+            line-height: 1;
+        }
+        .commentaire .bracket {
+            opacity: 0.7;
+        }
+
+        /* =================================================================
+           9. PERMALINK NOTES AS SKYBLOG COMMENTS CASCADE (#sky-notes)
+           ================================================================= */
+        #sky-notes-box {
+            margin-top: 16px;
+        }
+        #sky-notes-box .notes-inner {
+            padding: 8px 16px 14px;
+        }
+        #sky-notes-box ol.notes {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+        #sky-notes-box ol.notes li.note {
+            padding: 7px 4px;
+            border-bottom: 1px dotted var(--sky-border);
+            display: flex;
+            align-items: flex-start;
+            gap: 8px;
+            flex-wrap: wrap;
+            line-height: 1.4;
+        }
+        #sky-notes-box ol.notes li.note:last-child {
+            border-bottom: 0;
+        }
+        #sky-notes-box ol.notes li.note img.avatar {
+            width: 20px;
+            height: 20px;
+            border: 1px solid var(--sky-border);
+            vertical-align: middle;
+            flex-shrink: 0;
+        }
+        #sky-notes-box ol.notes li.note blockquote {
+            width: 100%;
+            margin: 5px 0 2px 28px;
+            padding: 4px 8px;
+            border-left: 2px solid var(--sky-accent);
+            background: var(--sky-subtle-bg);
+        }
+        #sky-notes-box ol.notes li.more_notes_link_container {
+            text-align: center;
+            justify-content: center;
+            padding-top: 10px;
+            font-weight: bold;
+        }
+
+        /* Following Page Blog Cards */
+        .following-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+            gap: 10px;
+        }
+        .following-card {
+            border: 1px var(--sky-border-style) var(--sky-border);
+            background: var(--sky-article-bg);
+            padding: 8px;
+            text-align: center;
+        }
+        .following-card img {
+            width: 64px;
+            height: 64px;
+            border: 1px solid var(--sky-border);
+            object-fit: cover;
+            margin-bottom: 5px;
+        }
+
+        /* =================================================================
+           10. CLASSIC SKYBLOG PAGINATION (#pagination-box)
+           ================================================================= */
+        #pagination-box {
+            text-align: center;
+            margin: 14px 0 18px;
+            padding: 8px 10px;
+            background-color: var(--sky-article-bg);
+            border: 1px var(--sky-border-style) var(--sky-border);
+            border-radius: var(--sky-radius);
+            color: var(--sky-text);
+        }
+        .pagination-links {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 4px 6px;
+            margin-bottom: 7px;
+        }
+        .pagination-links .current-page {
+            font-weight: bold;
+            color: var(--sky-title-text);
+            background: var(--sky-bar-bg);
+            border: 1px solid var(--sky-border);
+            padding: 1px 6px;
+        }
+        .pagination-links .disabled-nav {
+            opacity: 0.45;
+        }
+        .pagination-select-row {
+            font-size: 0.94em;
+        }
+        .pagination-select-row select {
+            font-family: inherit;
+            font-size: inherit;
+            background-color: var(--sky-sidebar-bg);
+            color: var(--sky-link);
+            border: 1px solid var(--sky-border);
+            padding: 1px 4px;
+            margin-left: 4px;
+        }
+
+        /* Classic Footer */
+        #sky-footer {
+            text-align: center;
+            padding: 10px 12px 18px;
+            font-size: 10px;
+            opacity: 0.8;
+            border-top: 1px dotted var(--sky-border);
+            margin-top: 10px;
+        }
+        #sky-footer a {
+            margin: 0 4px;
+        }
+
+        /* Toast Notification ("Lien copié !") */
+        #sky-toast {
+            position: fixed;
+            bottom: 16px;
+            right: 16px;
+            background: var(--sky-bar-bg);
+            color: var(--sky-title-text);
+            border: 1px solid var(--sky-border);
+            padding: 7px 12px;
+            font-weight: bold;
+            z-index: 9999;
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.2s ease;
+        }
+        #sky-toast.show {
+            opacity: 1;
+        }
+
+        /* Sparkle Cursor Particle */
+        .sky-sparkle {
+            position: fixed;
+            pointer-events: none;
+            z-index: 9998;
+            font-size: 12px;
+            line-height: 1;
+            user-select: none;
+            animation: skySparkleFade 0.75s ease-out forwards;
+        }
+        @keyframes skySparkleFade {
+            0% { opacity: 1; transform: translate(0, 0) scale(1); }
+            100% { opacity: 0; transform: translate(var(--dx, 0px), var(--dy, 18px)) scale(0.35); }
+        }
+
+        /* =================================================================
+           11. RESPONSIVE MOBILE FALLBACK (Keeps Retro Look Clean on Phones)
+           ================================================================= */
+        @media (max-width: 960px) {
+            body.era-2008-3col #main {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+            body.era-2008-3col #barright {
+                width: 100%;
+                max-width: 620px;
+                flex: 0 1 620px;
+                margin-top: 4px;
+            }
+        }
+        @media (max-width: 820px) {
+            #top {
+                padding-right: 12px;
+            }
+            #main,
+            body.era-2005-centered #main,
+            body.era-2008-3col #main,
+            body.era-2008-2col #main {
+                flex-direction: column;
+                align-items: stretch;
+                min-height: auto;
+                max-width: 640px;
+                margin: 8px auto 20px;
+                padding: 0 8px;
+                gap: 12px;
+            }
+            #coleft,
+            body.era-2005-centered #coleft,
+            body.era-2008-3col #coleft,
+            body.era-2008-2col #coleft {
+                width: 100%;
+                flex: none;
+                border: 1px var(--sky-border-style) var(--sky-border);
+            }
+            body.era-2008-3col #coleft,
+            body.era-2008-2col #coleft {
+                border: 0;
+            }
+            #center-col,
+            body.era-2005-centered #center-col,
+            body.era-2008-3col #center-col,
+            body.era-2008-2col #center-col {
+                padding: 0;
+                width: 100%;
+                flex: none;
+            }
+            #blogcontent {
+                width: 100%;
+            }
+            body.era-2008-3col #barright {
+                width: 100%;
+                max-width: none;
+                flex: none;
+            }
+            .article-body {
+                padding: 12px 14px 8px;
+            }
+            .article-meta-extra {
+                padding: 4px 14px 2px;
+            }
+        }
+
+        /* Custom User CSS */
+        {CustomCSS}
+    </style>
+</head>
+<body class="{select:Layout Era} preset-{select:Habillage Preset} pattern-{select:Background Pattern} font-{select:Font Family}{block:IfRoundedCorners} rounded-on{/block:IfRoundedCorners}{block:IfShowPhotoFrame} photo-frame-on{/block:IfShowPhotoFrame}{block:IfShowPhotoWatermark} watermark-on{/block:IfShowPhotoWatermark}{block:IfSparkleCursor} sparkle-on{/block:IfSparkleCursor}"
+      data-lang="{select:Language}"
+      data-pseudo="{block:IfPseudo}{text:Pseudo}{/block:IfPseudo}{block:IfNotPseudo}{Name}{/block:IfNotPseudo}"
+      data-has-custom-update="{block:IfLastUpdateDate}1{/block:IfLastUpdateDate}{block:IfNotLastUpdateDate}0{/block:IfNotLastUpdateDate}">
+
+    <!-- =================================================================
+         TOP SKYBLOG / SKYROCK BAR
+         ================================================================= -->
+    {block:IfShowTopBar}
+    <header id="top">
+        <div id="link-top-left">
+            <a href="/" title="{Title}">
+                <span class="skyblog-emblem">
+                    <!-- Authentic 2005-inspired Retro Star + Bold Outlined SKYBLOG Logo -->
+                    <svg class="skyblog-logo-svg" viewBox="0 0 218 52" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="{text:Top Logo Text}">
+                        <!-- Urban graffiti star behind letters -->
+                        <polygon points="55,2 62,17 79,14 66,25 71,44 55,34 40,45 44,26 30,17 47,17"
+                                 fill="var(--sky-accent)" stroke="#000000" stroke-width="2" stroke-linejoin="miter"/>
+                        <!-- Background shadow swoosh -->
+                        <text x="109" y="37" text-anchor="middle"
+                              font-family="Impact, 'Arial Black', Arial, sans-serif"
+                              font-size="31" font-weight="900" font-style="italic" letter-spacing="1.5"
+                              fill="none" stroke="var(--sky-accent)" stroke-width="9" stroke-linejoin="round">{text:Top Logo Text}</text>
+                        <text x="109" y="37" text-anchor="middle"
+                              font-family="Impact, 'Arial Black', Arial, sans-serif"
+                              font-size="31" font-weight="900" font-style="italic" letter-spacing="1.5"
+                              fill="none" stroke="#ffffff" stroke-width="5" stroke-linejoin="round">{text:Top Logo Text}</text>
+                        <text x="109" y="37" text-anchor="middle"
+                              font-family="Impact, 'Arial Black', Arial, sans-serif"
+                              font-size="31" font-weight="900" font-style="italic" letter-spacing="1.5"
+                              fill="#141414">{text:Top Logo Text}</text>
+                    </svg>
+                    {block:IfTopCTAText}
+                    <span class="skyblog-cta-pill">
+                        <span class="skyblog-cta-arrow">
+                            <svg width="9" height="9" viewBox="0 0 10 10" fill="#ffffff" xmlns="http://www.w3.org/2000/svg">
+                                <polygon points="2,2 8,5 2,8"/>
+                            </svg>
+                        </span>
+                        <span>{text:Top CTA Text}</span>
+                    </span>
+                    {/block:IfTopCTAText}
+                </span>
+            </a>
+        </div>
+
+        {block:IfBannerImage}
+        <div id="top-banner-slot">
+            <a href="/"><img class="custom-top-banner" src="{image:Banner}" alt="{Title}"></a>
+        </div>
+        {/block:IfBannerImage}
+
+        <div class="top-right-tools">
+            <span class="sky-url-badge">http://{block:IfPseudo}{text:Pseudo}{/block:IfPseudo}{block:IfNotPseudo}{Name}{/block:IfNotPseudo}.skyblog.com</span>
+            {block:IfShowSearchBar}
+            <form class="sky-search-form" action="/search" method="get" role="search">
+                <input type="text" name="q" value="{SearchQuery}" data-ph-fr="Rechercher..." data-ph-en="Search..." placeholder="Rechercher..." aria-label="Rechercher">
+                <button type="submit">OK</button>
+            </form>
+            {/block:IfShowSearchBar}
+        </div>
+    </header>
+    {/block:IfShowTopBar}
+
+    <!-- 2008 Skyrock Sub-Navigation Bar (#menubp) -->
+    <nav id="menubp" aria-label="Navigation Skyrock">
+        <ul>
+            <li><a href="/" data-fr="Blog" data-en="Blog">Blog</a></li>
+            <li class="sep">|</li>
+            {block:AskEnabled}
+            <li><a href="/ask" data-fr="Messages" data-en="Ask">Messages</a></li>
+            <li class="sep">|</li>
+            {/block:AskEnabled}
+            {block:Likes}
+            <li><a href="/likes" data-fr="Mes kiffs" data-en="Likes">Mes kiffs</a></li>
+            <li class="sep">|</li>
+            {/block:Likes}
+            {block:ShareFollowing}
+            <li><a href="/following" data-fr="Blogs suivis" data-en="Following">Blogs suivis</a></li>
+            <li class="sep">|</li>
+            {/block:ShareFollowing}
+            <li><a href="/archive" data-fr="Archives" data-en="Archive">Archives</a></li>
+            <li class="sep">|</li>
+            <li><a href="/random" data-fr="Au hasard" data-en="Random">Au hasard</a></li>
+            {block:HasPages}
+                {block:Pages}
+                <li class="sep">|</li>
+                <li><a href="{URL}">{Label}</a></li>
+                {/block:Pages}
+            {/block:HasPages}
+        </ul>
+        <span style="opacity:0.8; font-size:10px;">
+            <strong data-fr="Skyrock.com" data-en="Skyrock.com">Skyrock.com</strong> — {Title}
+        </span>
+    </nav>
+
+    <!-- Optional Retro Scrolling Marquee -->
+    {block:IfShowMarquee}
+    <div id="sky-marquee">
+        <span class="marquee-track">{text:Marquee Text}</span>
+    </div>
+    {/block:IfShowMarquee}
+
+    <!-- =================================================================
+         MAIN LAYOUT WRAPPER (#main)
+         ================================================================= -->
+    <div id="main">
+
+        <!-- LEFT SIDEBAR (#coleft -> #switchitem + #barleft) -->
+        <aside id="coleft">
+            <!-- 2008 Skyrock Blog | Profil Folder Tabs -->
+            <div id="switchitem">
+                <div id="currentbp"><a href="/" data-fr="Blog" data-en="Blog">Blog</a></div>
+                <div id="changebp"><a href="/archive" data-fr="Profil" data-en="Profile">Profil</a></div>
+            </div>
+
+            <div id="barleft">
+                <!-- Blog Title & Avatar -->
+                <div id="blogwhois" class="sb-section">
+                    <h1 class="sb-label" data-fr="Nom du Skyblog :" data-en="Blog Name:">Nom du Skyblog :</h1>
+                    <div class="sb-blog-name"><a href="/">{Title}</a></div>
+
+                    {block:IfShowAvatar}
+                    <div class="sb-avatar-wrap">
+                        <a href="/" title="{Title}">
+                            <img src="{PortraitURL-128}" alt="{Title}">
+                        </a>
+                    </div>
+                    {/block:IfShowAvatar}
+
+                    <hr class="sky-sep">
+
+                    <div>
+                        <strong data-fr="Pseudo :" data-en="Username:">Pseudo :</strong>
+                        {block:IfPseudo}{text:Pseudo}{/block:IfPseudo}{block:IfNotPseudo}{Name}{/block:IfNotPseudo}
+                    </div>
+
+                    {block:Description}
+                    <hr class="sky-sep">
+                    <div class="sb-label" data-fr="Description du Skyblog :" data-en="Description:">Description du Skyblog :</div>
+                    <div class="sb-desc">{Description}</div>
+                    {/block:Description}
+                </div>
+
+                <!-- Classic Skyblog Action Menu -->
+                <hr class="sky-sep">
+                <ul class="liste-actions">
+                    <li>
+                        <a href="/">
+                            <svg class="sky-ico" viewBox="0 0 16 16" fill="currentColor"><path d="M8 1L1 7h2v7h4V9h2v5h4V7h2L8 1z"/></svg>
+                            <span data-fr="Accueil du blog" data-en="Home">Accueil du blog</span>
+                        </a>
+                    </li>
+                    {block:AskEnabled}
+                    <li>
+                        <a href="/ask">
+                            <svg class="sky-ico" viewBox="0 0 16 16" fill="currentColor"><path d="M1 3h14v10H1V3zm1 1.5V12h12V4.5L8 9 2 4.5zM3 4l5 3.8L13 4H3z"/></svg>
+                            <span data-fr="Écrire un message" data-en="Send a message">Écrire un message</span>
+                        </a>
+                    </li>
+                    {/block:AskEnabled}
+                    {block:SubmissionsEnabled}
+                    <li>
+                        <a href="/submit">
+                            <svg class="sky-ico" viewBox="0 0 16 16" fill="currentColor"><path d="M12.5 1.5l2 2L5 13H3v-2l9.5-9.5zM2 14h12v1H2v-1z"/></svg>
+                            <span data-fr="Proposer un article" data-en="Submit a post">Proposer un article</span>
+                        </a>
+                    </li>
+                    {/block:SubmissionsEnabled}
+                    {block:Likes}
+                    <li>
+                        <a href="/likes">
+                            <svg class="sky-ico" viewBox="0 0 16 16" fill="currentColor"><path d="M8 14s-6-3.7-6-8a3.5 3.5 0 016-2.4A3.5 3.5 0 0114 6c0 4.3-6 8-6 8z"/></svg>
+                            <span data-fr="Mes kiffs" data-en="My likes">Mes kiffs</span>
+                        </a>
+                    </li>
+                    {/block:Likes}
+                    {block:ShareFollowing}
+                    <li>
+                        <a href="/following">
+                            <svg class="sky-ico" viewBox="0 0 16 16" fill="currentColor"><path d="M5.5 7a2.5 2.5 0 100-5 2.5 2.5 0 000 5zm5 1a2 2 0 100-4 2 2 0 000 4zM1 13.5C1 11.5 3 10 5.5 10S10 11.5 10 13.5V14H1v-.5zm9.5.5v-.5c0-1-.4-1.8-1-2.5.4-.1.7-.2 1.2-.2 2 0 4.3 1.2 4.3 2.7v.5h-4.5z"/></svg>
+                            <span data-fr="Blogs suivis" data-en="Following">Blogs suivis</span>
+                        </a>
+                    </li>
+                    {/block:ShareFollowing}
+                    <li>
+                        <a href="/archive">
+                            <svg class="sky-ico" viewBox="0 0 16 16" fill="currentColor"><path d="M2 2h12v3H2V2zm1 4h10v8H3V6zm3 2v1h4V8H6z"/></svg>
+                            <span data-fr="Archives" data-en="Archive">Archives</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="/random">
+                            <svg class="sky-ico" viewBox="0 0 16 16" fill="currentColor"><path d="M8 1l2 4.2 4.6.6-3.3 3.2.8 4.6L8 11.4 3.9 13.6l.8-4.6L1.4 5.8 6 5.2 8 1z"/></svg>
+                            <span data-fr="Article au hasard" data-en="Random post">Article au hasard</span>
+                        </a>
+                    </li>
+                    {block:HasPages}
+                        {block:Pages}
+                        <li>
+                            <a href="{URL}">
+                                <svg class="sky-ico" viewBox="0 0 16 16" fill="currentColor"><path d="M3 1h7l3 3v11H3V1zm6 1v3h3"/></svg>
+                                <span>{Label}</span>
+                            </a>
+                        </li>
+                        {/block:Pages}
+                    {/block:HasPages}
+                    <li>
+                        <a href="#share" class="js-share-blog">
+                            <svg class="sky-ico" viewBox="0 0 16 16" fill="currentColor"><path d="M12 2a2 2 0 100 4 2 2 0 000-4zM4 6a2 2 0 100 4 2 2 0 000-4zm8 4a2 2 0 100 4 2 2 0 000-4zM5.8 7.1l4.4-2.2M5.8 8.9l4.4 2.2" stroke="currentColor" stroke-width="1.3"/></svg>
+                            <span data-fr="Fais tourner ce Blog" data-en="Share this blog">Fais tourner ce Blog</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="{RSS}" target="_blank" rel="noopener">
+                            <svg class="sky-ico" viewBox="0 0 16 16" fill="currentColor"><circle cx="3.5" cy="12.5" r="1.5"/><path d="M2 7a7 7 0 017 7h2a9 9 0 00-9-9v2zm0-4a11 11 0 0111 11h2A13 13 0 002 1v2z"/></svg>
+                            <span data-fr="Flux RSS" data-en="RSS Feed">Flux RSS</span>
+                        </a>
+                    </li>
+                </ul>
+
+                <!-- Mini Profile Box ("Son profil") -->
+                {block:IfShowMiniProfile}
+                <div class="mini-profil-box">
+                    <div class="sb-heading-bar" data-fr="Son profil" data-en="Profile">Son profil</div>
+                    <div><strong>{block:IfPseudo}{text:Pseudo}{/block:IfPseudo}{block:IfNotPseudo}{Name}{/block:IfNotPseudo}</strong></div>
+                    {block:IfProfileDetails}<div class="mp-details">{text:Profile Details}</div>{/block:IfProfileDetails}
+                    {block:IfProfileMood}<div class="mp-mood">{text:Profile Mood}</div>{/block:IfProfileMood}
+                </div>
+                {/block:IfShowMiniProfile}
+
+                <!-- In 2-column layouts, render Stats, Music, Friends & Tags inside Left Sidebar -->
+                <div class="left-only-widgets">
+                    {block:IfShowStats}
+                    <hr class="sky-sep">
+                    <div class="sb-section">
+                        <div class="sb-label" data-fr="Date de création :" data-en="Created on:">Date de création :</div>
+                        <div>{block:IfCreationDate}{text:Creation Date}{/block:IfCreationDate}{block:IfNotCreationDate}2006{/block:IfNotCreationDate}</div>
+                    </div>
+                    <hr class="sky-sep">
+                    <div class="sb-section">
+                        <div class="sb-label" data-fr="Dernière mise à jour :" data-en="Last updated:">Dernière mise à jour :</div>
+                        <div class="js-last-update">{block:IfLastUpdateDate}{text:Last Update Date}{/block:IfLastUpdateDate}{block:IfNotLastUpdateDate}—{/block:IfNotLastUpdateDate}</div>
+                    </div>
+                    <hr class="sky-sep">
+                    <div class="sb-section">
+                        <div class="sb-label" data-fr="Autres infos :" data-en="Blog stats:">Autres infos :</div>
+                        <ul class="sky-stats-list">
+                            {block:IfVisitsCount}<li><strong>{text:Visits Count}</strong> <span data-fr="visites" data-en="visits">visites</span></li>{/block:IfVisitsCount}
+                            {block:IfArticlesCount}<li><strong>{text:Articles Count}</strong> <span data-fr="articles" data-en="posts">articles</span></li>{/block:IfArticlesCount}
+                            {block:IfFriendsCount}<li><strong>{text:Friends Count}</strong> <span data-fr="amis" data-en="friends">amis</span></li>{/block:IfFriendsCount}
+                        </ul>
+                    </div>
+                    {/block:IfShowStats}
+
+                    {block:IfShowMusicWidget}
+                    <div class="music-widget-box">
+                        <div class="sb-heading-bar" data-fr="Son morceau préféré" data-en="Favorite track">Son morceau préféré</div>
+                        <div class="music-cover-frame">
+                            {block:IfMusicCoverImage}<img src="{image:Music Cover}" alt="{text:Music Artist}">{/block:IfMusicCoverImage}
+                            {block:IfNotMusicCoverImage}
+                            <svg width="46" height="46" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="24" cy="24" r="22" fill="#181818" stroke="var(--sky-border)" stroke-width="2"/>
+                                <circle cx="24" cy="24" r="15" fill="none" stroke="#333" stroke-width="1"/>
+                                <circle cx="24" cy="24" r="10" fill="none" stroke="#333" stroke-width="1"/>
+                                <circle cx="24" cy="24" r="7" fill="var(--sky-accent)"/>
+                                <circle cx="24" cy="24" r="2.2" fill="#111"/>
+                            </svg>
+                            {/block:IfNotMusicCoverImage}
+                        </div>
+                        <div class="music-artist">{text:Music Artist}</div>
+                        <div class="music-track">{text:Music Track}</div>
+                        {block:IfMusicLinkURL}
+                        <a class="music-play-btn" href="{text:Music Link URL}" target="_blank" rel="noopener">
+                            <span>▶</span> <span data-fr="Écouter" data-en="Listen">Écouter</span>
+                        </a>
+                        {/block:IfMusicLinkURL}
+                        {block:IfNotMusicLinkURL}
+                        <span class="music-play-btn"><span>♪</span> <span data-fr="En écoute" data-en="Now playing">En écoute</span></span>
+                        {/block:IfNotMusicLinkURL}
+                        <div class="music-brand">Skyrock Music</div>
+                    </div>
+                    {/block:IfShowMusicWidget}
+
+                    {block:IfShowFriendsBox}
+                    {block:IfFriendsList}
+                    <hr class="sky-sep">
+                    <div class="sb-section">
+                        <div class="sb-label" data-fr="Mes Skyblogs préférés :" data-en="Favorite Blogs:">Mes Skyblogs préférés :</div>
+                        <ul class="friends-list js-friends-list" data-friends="{text:Friends List}"></ul>
+                    </div>
+                    {/block:IfFriendsList}
+                    {/block:IfShowFriendsBox}
+
+                    {block:IfShowTagsBox}
+                    {block:IfFeaturedTags}
+                    <div class="hotspots-box">
+                        <div class="hotspots-title" data-fr="Tags / Catégories" data-en="Featured Tags">Tags / Catégories</div>
+                        <div class="hotspots-tags js-featured-tags" data-tags="{text:Featured Tags}"></div>
+                    </div>
+                    {/block:IfFeaturedTags}
+                    {/block:IfShowTagsBox}
+                </div>
+
+                <!-- Retro Cybercop Badge -->
+                {block:IfShowCybercopBadge}
+                <div id="cybercop">
+                    <a href="https://www.tumblr.com/abuse" target="_blank" rel="noopener" class="cybercop-badge" title="Cybercop">
+                        <svg width="12" height="12" viewBox="0 0 16 16" fill="#63b3ff" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M8 1L2 3.5V8c0 3.7 2.6 6.2 6 7 3.4-.8 6-3.3 6-7V3.5L8 1zm0 2l4 1.7V8c0 2.6-1.7 4.4-4 5-2.3-.6-4-2.4-4-5V4.7L8 3z"/>
+                        </svg>
+                        <span>CYBERCOP</span>
+                    </a>
+                </div>
+                {/block:IfShowCybercopBadge}
+            </div>
+        </aside>
+
+        <!-- =================================================================
+             CENTER COLUMN — ARTICLES FEED (#center-col -> #blogcontent)
+             ================================================================= -->
+        <main id="center-col">
+            <div id="blogcontent">
+
+                <!-- Contextual Page Banners (Tag / Search / Day / Likes / Following) -->
+                {block:TagPage}
+                <div class="sky-context-banner">
+                    <div class="ctx-bar">
+                        <span><span data-fr="Articles tagués :" data-en="Posts tagged:">Articles tagués :</span> #{Tag}</span>
+                        <a href="/" data-fr="← Retour au blog" data-en="← Back to blog">← Retour au blog</a>
+                    </div>
+                </div>
+                {/block:TagPage}
+
+                {block:SearchPage}
+                <div class="sky-context-banner">
+                    <div class="ctx-bar">
+                        <span><span data-fr="Recherche :" data-en="Search results for:">Recherche :</span> « {SearchQuery} » ({SearchResultCount})</span>
+                        <a href="/" data-fr="← Retour au blog" data-en="← Back to blog">← Retour au blog</a>
+                    </div>
+                    {block:NoSearchResults}
+                    <div class="ctx-body" data-fr="Aucun article ne correspond à ta recherche." data-en="Sorry, no posts matched your search.">
+                        Aucun article ne correspond à ta recherche.
+                    </div>
+                    {/block:NoSearchResults}
+                </div>
+                {/block:SearchPage}
+
+                {block:DayPage}
+                <div class="sky-context-banner">
+                    <div class="ctx-bar">
+                        <span><span data-fr="Archives du" data-en="Posts from">Archives du</span> {DayOfMonth} {Month} {Year}</span>
+                        <a href="/" data-fr="← Retour au blog" data-en="← Back to blog">← Retour au blog</a>
+                    </div>
+                </div>
+                {/block:DayPage}
+
+                {block:LikesPage}
+                <div class="sky-context-banner">
+                    <div class="ctx-bar">
+                        <span data-fr="♥ Mes kiffs (Articles aimés)" data-en="♥ Liked Posts">♥ Mes kiffs (Articles aimés)</span>
+                        <a href="/" data-fr="← Retour au blog" data-en="← Back to blog">← Retour au blog</a>
+                    </div>
+                    {block:NoLikes}
+                    <div class="ctx-body" data-fr="Aucun kiff pour le moment." data-en="No liked posts yet.">Aucun kiff pour le moment.</div>
+                    {/block:NoLikes}
+                </div>
+                {/block:LikesPage}
+
+                {block:FollowingPage}
+                <div class="sky-context-banner">
+                    <div class="ctx-bar">
+                        <span data-fr="★ Blogs suivis (Mes amis Tumblr)" data-en="★ Following">★ Blogs suivis (Mes amis Tumblr)</span>
+                        <a href="/" data-fr="← Retour au blog" data-en="← Back to blog">← Retour au blog</a>
+                    </div>
+                    <div class="ctx-body">
+                        {block:NoFollowing}
+                        <p data-fr="Aucun blog suivi pour le moment." data-en="Not following any blogs yet.">Aucun blog suivi pour le moment.</p>
+                        {/block:NoFollowing}
+                        <div class="following-grid">
+                            {block:Blogs}
+                            <div class="following-card">
+                                <a href="{BlogURL}" target="_blank" rel="noopener">
+                                    <img src="{PortraitURL-64}" alt="{Username}">
+                                    <div><strong>{Username}</strong></div>
+                                    <div style="font-size:0.9em; opacity:0.85;">{Title}</div>
+                                </a>
+                            </div>
+                            {/block:Blogs}
+                        </div>
+                    </div>
+                </div>
+                {/block:FollowingPage}
+
+                {block:IndexPage}
+                {block:NoPosts}
+                <div class="sky-context-banner">
+                    <div class="ctx-bar"><span data-fr="Skyblog vide" data-en="No Posts Yet">Skyblog vide</span></div>
+                    <div class="ctx-body" data-fr="Aucun article n'a encore été publié sur ce Skyblog !" data-en="No posts have been published yet!">
+                        Aucun article n'a encore été publié sur ce Skyblog !
+                    </div>
+                </div>
+                {/block:NoPosts}
+                {/block:IndexPage}
+
+                <!-- =====================================================
+                     POSTS LOOP
+                     ===================================================== -->
+                {block:Posts inlineMediaWidth="560" inlineNestedMediaWidth="560"}
+                <article class="article-box post-{PostType}" id="a-{PostID}" data-post-id="{PostID}">
+
+                    <!-- 1. TOP TITLE BAR (.article-top-bottom.titre) -->
+                    <div class="article-top-bottom titre">
+                        <h2>
+                            {block:Text}
+                                <a href="{Permalink}" class="js-post-title" data-default-fr="Article{block:Date} #{PostID}{/block:Date}" data-default-en="Post{block:Date} #{PostID}{/block:Date}">{block:Title}{Title}{/block:Title}</a>
+                            {/block:Text}
+                            {block:Photo}
+                                <a href="{Permalink}"><span data-fr="Photo" data-en="Photo">Photo</span> — #{PostID}</a>
+                            {/block:Photo}
+                            {block:Panorama}
+                                <a href="{Permalink}"><span data-fr="Panorama" data-en="Panorama">Panorama</span> — #{PostID}</a>
+                            {/block:Panorama}
+                            {block:Photoset}
+                                <a href="{Permalink}"><span data-fr="Photos" data-en="Photoset">Photos</span> — #{PostID}</a>
+                            {/block:Photoset}
+                            {block:Quote}
+                                <a href="{Permalink}"><span data-fr="★ Citation" data-en="★ Quote">★ Citation</span></a>
+                            {/block:Quote}
+                            {block:Link}
+                                <a href="{URL}" {Target}>{Name}</a>
+                            {/block:Link}
+                            {block:Chat}
+                                <a href="{Permalink}" class="js-post-title" data-default-fr="Dialogue / Chat" data-default-en="Chat">{block:Title}{Title}{/block:Title}</a>
+                            {/block:Chat}
+                            {block:Audio}
+                                <a href="{Permalink}"><span data-fr="♫ Musique" data-en="♫ Audio">♫ Musique</span>{block:TrackName} — {TrackName}{/block:TrackName}</a>
+                            {/block:Audio}
+                            {block:Video}
+                                <a href="{Permalink}"><span data-fr="▶ Vidéo" data-en="▶ Video">▶ Vidéo</span> — #{PostID}</a>
+                            {/block:Video}
+                            {block:Answer}
+                                <a href="{Permalink}"><span data-fr="? Question de" data-en="? Ask from">? Question de</span> {Asker}</a>
+                            {/block:Answer}
+                        </h2>
+                        {block:PinnedPostLabel}
+                        <span class="pinned-badge">★ {PinnedPostLabel}</span>
+                        {/block:PinnedPostLabel}
+                    </div>
+
+                    <!-- 2. ARTICLE BODY (.article-body) -->
+                    <div class="article-body">
+
+                        <!-- TEXT POST (including modern NPF posts!) -->
+                        {block:Text}
+                            {block:NotReblog}
+                                <div class="post-body">{Body}</div>
+                            {/block:NotReblog}
+                            {block:RebloggedFrom}
+                                <div class="reblog-list">
+                                    {block:Reblogs}
+                                    <div class="reblog-item{block:isOriginalEntry} is-original{/block:isOriginalEntry}">
+                                        <div class="reblog-header">
+                                            {block:HasAvatar}<img class="reblog-avatar" src="{PortraitURL-64}" alt="{Username}">{/block:HasAvatar}
+                                            {block:HasPermalink}<a href="{Permalink}" target="_blank" rel="noopener">{Username}</a>{/block:HasPermalink}
+                                            {block:HasNoPermalink}<span class="{block:IsDeactivated}reblog-user-deactivated{/block:IsDeactivated}">{Username}</span>{/block:HasNoPermalink}
+                                        </div>
+                                        <div class="reblog-body">{Body}</div>
+                                    </div>
+                                    {/block:Reblogs}
+                                </div>
+                            {/block:RebloggedFrom}
+                        {/block:Text}
+
+                        <!-- PHOTO POST -->
+                        {block:Photo}
+                            <div class="sky-media-center">
+                                <div class="sky-photo-wrap">
+                                    {LinkOpenTag}<img src="{PhotoURL-HighRes}" alt="{PhotoAlt}">{LinkCloseTag}
+                                    <span class="sky-watermark">© {block:IfPseudo}{text:Pseudo}{/block:IfPseudo}{block:IfNotPseudo}{Name}{/block:IfNotPseudo}.skyblog.com</span>
+                                </div>
+                            </div>
+                            {block:NotReblog}
+                                {block:Caption}<div class="post-body">{Caption}</div>{/block:Caption}
+                            {/block:NotReblog}
+                            {block:RebloggedFrom}
+                                <div class="reblog-list">
+                                    {block:Reblogs}
+                                    <div class="reblog-item{block:isOriginalEntry} is-original{/block:isOriginalEntry}">
+                                        <div class="reblog-header">
+                                            {block:HasAvatar}<img class="reblog-avatar" src="{PortraitURL-64}" alt="{Username}">{/block:HasAvatar}
+                                            {block:HasPermalink}<a href="{Permalink}" target="_blank" rel="noopener">{Username}</a>{/block:HasPermalink}
+                                            {block:HasNoPermalink}<span class="{block:IsDeactivated}reblog-user-deactivated{/block:IsDeactivated}">{Username}</span>{/block:HasNoPermalink}
+                                        </div>
+                                        <div class="reblog-body">{Body}</div>
+                                    </div>
+                                    {/block:Reblogs}
+                                </div>
+                            {/block:RebloggedFrom}
+                        {/block:Photo}
+
+                        <!-- PANORAMA POST -->
+                        {block:Panorama}
+                            <div class="sky-media-center">
+                                <div class="sky-photo-wrap">
+                                    {LinkOpenTag}<img src="{PhotoURL-Panorama}" alt="{PhotoAlt}">{LinkCloseTag}
+                                    <span class="sky-watermark">© {block:IfPseudo}{text:Pseudo}{/block:IfPseudo}{block:IfNotPseudo}{Name}{/block:IfNotPseudo}.skyblog.com</span>
+                                </div>
+                            </div>
+                            {block:NotReblog}
+                                {block:Caption}<div class="post-body">{Caption}</div>{/block:Caption}
+                            {/block:NotReblog}
+                            {block:RebloggedFrom}
+                                <div class="reblog-list">
+                                    {block:Reblogs}
+                                    <div class="reblog-item">
+                                        <div class="reblog-header">
+                                            {block:HasAvatar}<img class="reblog-avatar" src="{PortraitURL-64}" alt="{Username}">{/block:HasAvatar}
+                                            {block:HasPermalink}<a href="{Permalink}" target="_blank" rel="noopener">{Username}</a>{/block:HasPermalink}
+                                            {block:HasNoPermalink}<span class="{block:IsDeactivated}reblog-user-deactivated{/block:IsDeactivated}">{Username}</span>{/block:HasNoPermalink}
+                                        </div>
+                                        <div class="reblog-body">{Body}</div>
+                                    </div>
+                                    {/block:Reblogs}
+                                </div>
+                            {/block:RebloggedFrom}
+                        {/block:Panorama}
+
+                        <!-- PHOTOSET POST -->
+                        {block:Photoset}
+                            <div class="sky-media-center">
+                                {Photoset-500}
+                            </div>
+                            {block:NotReblog}
+                                {block:Caption}<div class="post-body">{Caption}</div>{/block:Caption}
+                            {/block:NotReblog}
+                            {block:RebloggedFrom}
+                                <div class="reblog-list">
+                                    {block:Reblogs}
+                                    <div class="reblog-item{block:isOriginalEntry} is-original{/block:isOriginalEntry}">
+                                        <div class="reblog-header">
+                                            {block:HasAvatar}<img class="reblog-avatar" src="{PortraitURL-64}" alt="{Username}">{/block:HasAvatar}
+                                            {block:HasPermalink}<a href="{Permalink}" target="_blank" rel="noopener">{Username}</a>{/block:HasPermalink}
+                                            {block:HasNoPermalink}<span class="{block:IsDeactivated}reblog-user-deactivated{/block:IsDeactivated}">{Username}</span>{/block:HasNoPermalink}
+                                        </div>
+                                        <div class="reblog-body">{Body}</div>
+                                    </div>
+                                    {/block:Reblogs}
+                                </div>
+                            {/block:RebloggedFrom}
+                        {/block:Photoset}
+
+                        <!-- QUOTE POST -->
+                        {block:Quote}
+                            <div class="sky-quote-box">
+                                <blockquote class="sky-quote-text {Length}">« {Quote} »</blockquote>
+                                {block:Source}<div class="sky-quote-source">— {Source}</div>{/block:Source}
+                            </div>
+                        {/block:Quote}
+
+                        <!-- LINK POST -->
+                        {block:Link}
+                            <div class="sky-link-card">
+                                <a class="sky-link-anchor" href="{URL}" {Target}>
+                                    {block:Thumbnail}<div class="sky-link-thumb"><img src="{Thumbnail-HighRes}" alt="{Name}"></div>{/block:Thumbnail}
+                                    {block:Host}<div class="sky-link-host">{Host}</div>{/block:Host}
+                                    <div class="sky-link-title">» {Name}</div>
+                                    {block:Excerpt}<div class="sky-link-excerpt">{Excerpt}</div>{/block:Excerpt}
+                                    {block:Author}<div style="font-size:0.9em; margin-top:4px; opacity:0.8;">{Author}</div>{/block:Author}
+                                </a>
+                            </div>
+                            {block:NotReblog}
+                                {block:Description}<div class="post-body">{Description}</div>{/block:Description}
+                            {/block:NotReblog}
+                            {block:RebloggedFrom}
+                                <div class="reblog-list">
+                                    {block:Reblogs}
+                                    <div class="reblog-item">
+                                        <div class="reblog-header">
+                                            {block:HasAvatar}<img class="reblog-avatar" src="{PortraitURL-64}" alt="{Username}">{/block:HasAvatar}
+                                            {block:HasPermalink}<a href="{Permalink}" target="_blank" rel="noopener">{Username}</a>{/block:HasPermalink}
+                                            {block:HasNoPermalink}<span class="{block:IsDeactivated}reblog-user-deactivated{/block:IsDeactivated}">{Username}</span>{/block:HasNoPermalink}
+                                        </div>
+                                        <div class="reblog-body">{Body}</div>
+                                    </div>
+                                    {/block:Reblogs}
+                                </div>
+                            {/block:RebloggedFrom}
+                        {/block:Link}
+
+                        <!-- CHAT POST -->
+                        {block:Chat}
+                            <ul class="sky-chat-list">
+                                {block:Lines}
+                                <li class="chat-{Alt}">
+                                    {block:Label}<span class="chat-label">{Label}</span>{/block:Label}
+                                    <span>{Line}</span>
+                                </li>
+                                {/block:Lines}
+                            </ul>
+                        {/block:Chat}
+
+                        <!-- AUDIO POST -->
+                        {block:Audio}
+                            <div class="sky-audio-wrap">
+                                {block:AudioEmbed}{AudioEmbed color="white"}{/block:AudioEmbed}
+                            </div>
+                            {block:NotReblog}
+                                {block:Caption}<div class="post-body">{Caption}</div>{/block:Caption}
+                            {/block:NotReblog}
+                            {block:RebloggedFrom}
+                                <div class="reblog-list">
+                                    {block:Reblogs}
+                                    <div class="reblog-item">
+                                        <div class="reblog-header">
+                                            {block:HasAvatar}<img class="reblog-avatar" src="{PortraitURL-64}" alt="{Username}">{/block:HasAvatar}
+                                            {block:HasPermalink}<a href="{Permalink}" target="_blank" rel="noopener">{Username}</a>{/block:HasPermalink}
+                                            {block:HasNoPermalink}<span class="{block:IsDeactivated}reblog-user-deactivated{/block:IsDeactivated}">{Username}</span>{/block:HasNoPermalink}
+                                        </div>
+                                        <div class="reblog-body">{Body}</div>
+                                    </div>
+                                    {/block:Reblogs}
+                                </div>
+                            {/block:RebloggedFrom}
+                        {/block:Audio}
+
+                        <!-- VIDEO POST -->
+                        {block:Video}
+                            <div class="sky-video-wrap">
+                                {Video-500}
+                            </div>
+                            {block:NotReblog}
+                                {block:Caption}<div class="post-body">{Caption}</div>{/block:Caption}
+                            {/block:NotReblog}
+                            {block:RebloggedFrom}
+                                <div class="reblog-list">
+                                    {block:Reblogs}
+                                    <div class="reblog-item">
+                                        <div class="reblog-header">
+                                            {block:HasAvatar}<img class="reblog-avatar" src="{PortraitURL-64}" alt="{Username}">{/block:HasAvatar}
+                                            {block:HasPermalink}<a href="{Permalink}" target="_blank" rel="noopener">{Username}</a>{/block:HasPermalink}
+                                            {block:HasNoPermalink}<span class="{block:IsDeactivated}reblog-user-deactivated{/block:IsDeactivated}">{Username}</span>{/block:HasNoPermalink}
+                                        </div>
+                                        <div class="reblog-body">{Body}</div>
+                                    </div>
+                                    {/block:Reblogs}
+                                </div>
+                            {/block:RebloggedFrom}
+                        {/block:Video}
+
+                        <!-- ANSWER / ASK POST -->
+                        {block:Answer}
+                            <div class="sky-ask-box">
+                                <img class="sky-ask-avatar" src="{AskerPortraitURL-96}" alt="">
+                                <div class="sky-ask-content">
+                                    <div class="sky-ask-meta">{Asker} <span data-fr="a écrit :" data-en="asked:">a écrit :</span></div>
+                                    <div>{Question}</div>
+                                </div>
+                            </div>
+                            {block:Answerer}
+                            <div class="sky-ask-box">
+                                <img class="sky-ask-avatar" src="{AnswererPortraitURL-96}" alt="">
+                                <div class="sky-ask-content">
+                                    <div class="sky-ask-meta">{Answerer} <span data-fr="a répondu :" data-en="answered:">a répondu :</span></div>
+                                    <div>{Answer}</div>
+                                </div>
+                            </div>
+                            {/block:Answerer}
+                            {block:NotReblog}
+                                <div class="sky-answer-box post-body">{Replies}</div>
+                            {/block:NotReblog}
+                            {block:RebloggedFrom}
+                                <div class="reblog-list">
+                                    {block:Reblogs}
+                                    <div class="reblog-item">
+                                        <div class="reblog-header">
+                                            {block:HasAvatar}<img class="reblog-avatar" src="{PortraitURL-64}" alt="{Username}">{/block:HasAvatar}
+                                            {block:HasPermalink}<a href="{Permalink}" target="_blank" rel="noopener">{Username}</a>{/block:HasPermalink}
+                                            {block:HasNoPermalink}<span class="{block:IsDeactivated}reblog-user-deactivated{/block:IsDeactivated}">{Username}</span>{/block:HasNoPermalink}
+                                        </div>
+                                        <div class="reblog-body">{Body}</div>
+                                    </div>
+                                    {/block:Reblogs}
+                                </div>
+                            {/block:RebloggedFrom}
+                        {/block:Answer}
+
+                    </div><!-- /.article-body -->
+
+                    <!-- 3. TAGS & SOURCE -->
+                    {block:Date}
+                        {block:IfShowPostTags}
+                            {block:HasTags}
+                            <div class="article-meta-extra">
+                                <div class="article-tags">
+                                    <span class="tags-lbl" data-fr="Tags :" data-en="Tags:">Tags :</span>
+                                    {block:Tags}<a href="{TagURL}">#{Tag}</a>{/block:Tags}
+                                </div>
+                            </div>
+                            {/block:HasTags}
+                        {/block:IfShowPostTags}
+
+                        <!-- 4. AUTHENTIC SKYBLOG COMMENT / KIFF BAR (.commentaire) -->
+                        <div class="commentaire">
+                            <span class="commentaire-group">
+                                <span class="bracket">[</span>
+                                <span class="kiff-control">
+                                    {LikeButton size="14" color="grey"}
+                                    <span data-fr="Kiffer" data-en="Like">Kiffer</span>
+                                </span>
+                                <span>|</span>
+                                <a href="{ReblogURL}" target="_blank" rel="noopener" data-fr="Rebloguer" data-en="Reblog">Rebloguer</a>
+                                <span class="bracket">]</span>
+                            </span>
+
+                            <span class="commentaire-group">
+                                <span class="bracket">[</span>
+                                <a href="{Permalink}#notes" data-fr="Ajouter un commentaire" data-en="Add a comment">Ajouter un commentaire</a>
+                                {block:NoteCount}
+                                <span>|</span>
+                                <a href="{Permalink}#notes"><span class="js-note-count" data-count="{NoteCount}">{NoteCount}</span> <span class="js-note-label" data-count="{NoteCount}">commentaires</span></a>
+                                {/block:NoteCount}
+                                <span class="bracket">]</span>
+                            </span>
+                        </div>
+
+                        <!-- 5. BOTTOM DATE BAR (.article-top-bottom.dates) -->
+                        <div class="article-top-bottom dates">
+                            <div class="date-left">
+                                <a class="date-anchor" href="{Permalink}" title="{TimeAgo}">#</a>
+                                <span class="js-post-date"
+                                      data-dow="{DayOfWeek}"
+                                      data-day="{DayOfMonthWithZero}"
+                                      data-month="{Month}"
+                                      data-year="{Year}"
+                                      data-time="{24HourWithZero}:{Minutes}">Posté le {DayOfWeek} {DayOfMonthWithZero} {Month} {Year} à {24HourWithZero}:{Minutes}</span>
+                            </div>
+                            <div class="date-right">
+                                {block:IfShowReblogSource}
+                                    {block:RebloggedFrom}
+                                        <span data-fr="Via" data-en="Via">Via</span> <a href="{ReblogParentURL}" target="_blank" rel="noopener">{ReblogParentName}</a>
+                                    {/block:RebloggedFrom}
+                                    {block:NotReblog}
+                                        {block:ContentSource}<span data-fr="Source :" data-en="Source:">Source :</span> <a href="{SourceURL}" target="_blank" rel="noopener">{SourceTitle}</a>{/block:ContentSource}
+                                    {/block:NotReblog}
+                                {/block:IfShowReblogSource}
+                            </div>
+                        </div>
+                    {/block:Date}
+
+                </article>
+
+                <!-- PERMALINK NOTES CASCADE (Styled like Skyblog Commentaires) -->
+                {block:PermalinkPage}
+                    {block:PostNotes}
+                    <section id="sky-notes-box" class="article-box">
+                        <div class="article-top-bottom titre" id="notes">
+                            <h2><span data-fr="Commentaires &amp; Kiffs" data-en="Comments &amp; Notes">Commentaires &amp; Kiffs</span> ({NoteCount})</h2>
+                            <a href="/" data-fr="← Retour aux articles" data-en="← Back to posts">← Retour aux articles</a>
+                        </div>
+                        <div class="notes-inner">
+                            {PostNotes-64}
+                        </div>
+                    </section>
+                    {/block:PostNotes}
+                {/block:PermalinkPage}
+                {/block:Posts}
+
+                <!-- =====================================================
+                     CLASSIC SKYBLOG PAGINATION (#pagination-box)
+                     ===================================================== -->
+                {block:Pagination}
+                <nav id="pagination-box" aria-label="Pagination" data-current-page="{CurrentPage}" data-total-pages="{TotalPages}">
+                    <div class="pagination-links">
+                        {block:PreviousPage}
+                            <a href="{PreviousPage}" accesskey="<">&lt;&lt;&lt; <span data-fr="Page précédente" data-en="Previous">Page précédente</span></a>
+                            <span>|</span>
+                        {/block:PreviousPage}
+
+                        {block:JumpPagination length="7"}
+                            {block:CurrentPage}
+                                <span class="current-page">{PageNumber}</span>
+                            {/block:CurrentPage}
+                            {block:JumpPage}
+                                <a href="{URL}">{PageNumber}</a>
+                            {/block:JumpPage}
+                            <span>|</span>
+                        {/block:JumpPagination}
+
+                        {block:NextPage}
+                            <a href="{NextPage}" accesskey=">"><span data-fr="Page suivante" data-en="Next">Page suivante</span> &gt;&gt;&gt;</a>
+                        {/block:NextPage}
+                    </div>
+
+                    <div class="pagination-select-row">
+                        <label for="sky-page-select" data-fr="Sélectionne une page :" data-en="Jump to page:">Sélectionne une page :</label>
+                        <select id="sky-page-select" aria-label="Page"></select>
+                    </div>
+                </nav>
+                {/block:Pagination}
+
+                <!-- RETRO FOOTER -->
+                <footer id="sky-footer">
+                    <div>
+                        <strong>{Title}</strong> —
+                        <a href="/" data-fr="Accueil" data-en="Home">Accueil</a> ·
+                        <a href="/archive" data-fr="Archives" data-en="Archive">Archives</a> ·
+                        {block:AskEnabled}<a href="/ask" data-fr="Contact" data-en="Ask">Contact</a> · {/block:AskEnabled}
+                        <a href="{RSS}" target="_blank" rel="noopener">RSS</a>
+                    </div>
+                    <div style="margin-top:3px; opacity:0.75;" data-fr="Habillage rétro inspiré des Skyblogs 2005–2008 · Hébergé sur Tumblr" data-en="Retro theme inspired by 2005–2008 Skyblogs · Powered by Tumblr">
+                        Habillage rétro inspiré des Skyblogs 2005–2008 · Hébergé sur Tumblr
+                    </div>
+                </footer>
+
+            </div><!-- /#blogcontent -->
+        </main><!-- /#center-col -->
+
+        <!-- =================================================================
+             RIGHT SIDEBAR (#barright — Visible in 2008 3-Column Mode)
+             ================================================================= -->
+        <aside id="barright">
+            {block:IfShowStats}
+            <div id="bloginfo" class="sb-section">
+                <div class="sb-heading-bar" data-fr="Infos" data-en="Blog Info">Infos</div>
+                <ul class="sky-stats-list">
+                    <li><span data-fr="Création :" data-en="Created:">Création :</span> <span>{block:IfCreationDate}{text:Creation Date}{/block:IfCreationDate}{block:IfNotCreationDate}2006{/block:IfNotCreationDate}</span></li>
+                    <li><span data-fr="Mise à jour :" data-en="Updated:">Mise à jour :</span> <span class="js-last-update">{block:IfLastUpdateDate}{text:Last Update Date}{/block:IfLastUpdateDate}{block:IfNotLastUpdateDate}—{/block:IfNotLastUpdateDate}</span></li>
+                    {block:IfVisitsCount}<li><strong>{text:Visits Count}</strong> <span data-fr="visites" data-en="visits">visites</span></li>{/block:IfVisitsCount}
+                    {block:IfArticlesCount}<li><strong>{text:Articles Count}</strong> <span data-fr="articles" data-en="posts">articles</span></li>{/block:IfArticlesCount}
+                    {block:IfFriendsCount}<li><strong>{text:Friends Count}</strong> <span data-fr="amis" data-en="friends">amis</span></li>{/block:IfFriendsCount}
+                </ul>
+            </div>
+            {/block:IfShowStats}
+
+            {block:IfShowMusicWidget}
+            <div id="musicwidget" class="music-widget-box">
+                <div class="sb-heading-bar" data-fr="Son morceau préféré" data-en="Favorite track">Son morceau préféré</div>
+                <div class="music-cover-frame">
+                    {block:IfMusicCoverImage}<img src="{image:Music Cover}" alt="{text:Music Artist}">{/block:IfMusicCoverImage}
+                    {block:IfNotMusicCoverImage}
+                    <svg width="46" height="46" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="24" cy="24" r="22" fill="#181818" stroke="var(--sky-border)" stroke-width="2"/>
+                        <circle cx="24" cy="24" r="15" fill="none" stroke="#333" stroke-width="1"/>
+                        <circle cx="24" cy="24" r="10" fill="none" stroke="#333" stroke-width="1"/>
+                        <circle cx="24" cy="24" r="7" fill="var(--sky-accent)"/>
+                        <circle cx="24" cy="24" r="2.2" fill="#111"/>
+                    </svg>
+                    {/block:IfNotMusicCoverImage}
+                </div>
+                <div class="music-artist">{text:Music Artist}</div>
+                <div class="music-track">{text:Music Track}</div>
+                {block:IfMusicLinkURL}
+                <a class="music-play-btn" href="{text:Music Link URL}" target="_blank" rel="noopener">
+                    <span>▶</span> <span data-fr="Écouter" data-en="Listen">Écouter</span>
+                </a>
+                {/block:IfMusicLinkURL}
+                {block:IfNotMusicLinkURL}
+                <span class="music-play-btn"><span>♪</span> <span data-fr="En écoute" data-en="Now playing">En écoute</span></span>
+                {/block:IfNotMusicLinkURL}
+                <div class="music-brand">Skyrock Music</div>
+            </div>
+            {/block:IfShowMusicWidget}
+
+            {block:IfShowFriendsBox}
+            {block:IfFriendsList}
+            <div id="amis" class="sb-section">
+                <div class="sb-heading-bar" data-fr="Ses amis" data-en="Friends">Ses amis</div>
+                <ul class="friends-list js-friends-list" data-friends="{text:Friends List}"></ul>
+            </div>
+            {/block:IfFriendsList}
+            {/block:IfShowFriendsBox}
+
+            {block:IfShowTagsBox}
+            {block:IfFeaturedTags}
+            <div class="hotspots-box">
+                <div class="hotspots-title" data-fr="Tags / Catégories" data-en="Featured Tags">Tags / Catégories</div>
+                <div class="hotspots-tags js-featured-tags" data-tags="{text:Featured Tags}"></div>
+            </div>
+            {/block:IfFeaturedTags}
+            {/block:IfShowTagsBox}
+        </aside>
+
+    </div><!-- /#main -->
+
+    <div id="sky-toast" role="status" aria-live="polite"></div>
+
+    <!-- =================================================================
+         LIGHTWEIGHT ENHANCEMENTS (French/English Localization, Friends &
+         Tags Builders, Page Selector, NPF Watermarks, Share & Sparkles)
+         ================================================================= -->
+    <script>
+    (function () {
+        var body = document.body;
+        var lang = body.getAttribute("data-lang") || "fr";
+        var pseudo = body.getAttribute("data-pseudo") || "mon-blog";
+
+        /* 1. Language Localization (French Authentic Skyblog / English) */
+        document.querySelectorAll("[data-fr][data-en]").forEach(function (el) {
+            el.textContent = lang === "en" ? el.getAttribute("data-en") : el.getAttribute("data-fr");
+        });
+        document.querySelectorAll("[data-ph-fr][data-ph-en]").forEach(function (el) {
+            el.setAttribute("placeholder", lang === "en" ? el.getAttribute("data-ph-en") : el.getAttribute("data-ph-fr"));
+        });
+        /* Populate fallback titles for untitled text/chat posts */
+        document.querySelectorAll(".js-post-title").forEach(function (el) {
+            if (!el.textContent.trim()) {
+                el.textContent = lang === "en"
+                    ? (el.getAttribute("data-default-en") || "Post")
+                    : (el.getAttribute("data-default-fr") || "Article");
+            }
+        });
+
+        /* 2. Authentic Skyblog Date Formatting */
+        var daysFr = {
+            "Monday": "lundi", "Tuesday": "mardi", "Wednesday": "mercredi",
+            "Thursday": "jeudi", "Friday": "vendredi", "Saturday": "samedi", "Sunday": "dimanche"
+        };
+        var monthsFr = {
+            "January": "janvier", "February": "février", "March": "mars", "April": "avril",
+            "May": "mai", "June": "juin", "July": "juillet", "August": "août",
+            "September": "septembre", "October": "octobre", "November": "novembre", "December": "décembre"
+        };
+
+        var latestDateText = "";
+        document.querySelectorAll(".js-post-date").forEach(function (el, idx) {
+            var dow = el.getAttribute("data-dow") || "";
+            var day = el.getAttribute("data-day") || "";
+            var month = el.getAttribute("data-month") || "";
+            var year = el.getAttribute("data-year") || "";
+            var time = el.getAttribute("data-time") || "";
+            if (!year) return;
+
+            if (lang === "en") {
+                el.textContent = "Posted on " + dow + ", " + month + " " + day + ", " + year + " at " + time;
+                if (idx === 0) latestDateText = month.slice(0, 3) + " " + day + ", " + year;
+            } else {
+                var dFr = daysFr[dow] || dow.toLowerCase();
+                var mFr = monthsFr[month] || month.toLowerCase();
+                el.textContent = "Posté le " + dFr + " " + day + " " + mFr + " " + year + " à " + time;
+                if (idx === 0) {
+                    var shortD = dFr ? (dFr.charAt(0).toUpperCase() + dFr.slice(1, 3) + ".") : "";
+                    latestDateText = shortD + " " + day + " " + mFr + " " + year;
+                }
+            }
+        });
+
+        /* Auto-populate "Dernière mise à jour" if left empty in Customizer */
+        if (body.getAttribute("data-has-custom-update") === "0" && latestDateText) {
+            document.querySelectorAll(".js-last-update").forEach(function (el) {
+                el.textContent = latestDateText;
+            });
+        }
+
+        /* 3. Pluralize Comment / Note Labels */
+        document.querySelectorAll(".js-note-label").forEach(function (el) {
+            var raw = (el.getAttribute("data-count") || "0").replace(/[^0-9]/g, "");
+            var n = parseInt(raw, 10) || 0;
+            if (lang === "en") {
+                el.textContent = n === 1 ? "comment" : "comments";
+            } else {
+                el.textContent = n === 1 ? "commentaire" : "commentaires";
+            }
+        });
+
+        /* 4. Build Friends List from Customizer "Name|URL, Name2|URL2" */
+        document.querySelectorAll(".js-friends-list").forEach(function (ul) {
+            var raw = (ul.getAttribute("data-friends") || "").trim();
+            if (!raw) return;
+            raw.split(",").forEach(function (entry) {
+                var trimmed = entry.trim();
+                if (!trimmed) return;
+                var parts = trimmed.split("|");
+                var name = parts[0].trim();
+                var url = parts[1] ? parts[1].trim() : ("https://" + encodeURIComponent(name) + ".tumblr.com");
+                if (!/^https?:\/\//i.test(url) && url.charAt(0) !== "/") {
+                    url = "https://" + url;
+                }
+                var li = document.createElement("li");
+                var a = document.createElement("a");
+                a.href = url;
+                a.target = "_blank";
+                a.rel = "noopener";
+                a.textContent = name;
+                li.appendChild(a);
+                ul.appendChild(li);
+            });
+        });
+
+        /* 5. Build Featured Tags ("Hotspots") from Comma-Separated List */
+        document.querySelectorAll(".js-featured-tags").forEach(function (box) {
+            var raw = (box.getAttribute("data-tags") || "").trim();
+            if (!raw) return;
+            raw.split(",").forEach(function (tag) {
+                var clean = tag.trim().replace(/^#/, "");
+                if (!clean) return;
+                var a = document.createElement("a");
+                a.href = "/tagged/" + encodeURIComponent(clean);
+                a.textContent = "#" + clean;
+                box.appendChild(a);
+            });
+        });
+
+        /* 6. Add Optional Retro Watermark to NPF Inline Images */
+        if (body.classList.contains("watermark-on")) {
+            document.querySelectorAll(".article-body figure.tmblr-full").forEach(function (fig) {
+                if (fig.querySelector("img") && !fig.querySelector(".sky-watermark")) {
+                    var wm = document.createElement("span");
+                    wm.className = "sky-watermark";
+                    wm.textContent = "© " + pseudo + ".skyblog.com";
+                    fig.appendChild(wm);
+                }
+            });
+        }
+
+        /* 7. Classic Skyblog "Sélectionne une page" Dropdown */
+        var pagBox = document.getElementById("pagination-box");
+        var pagSelect = document.getElementById("sky-page-select");
+        if (pagBox && pagSelect) {
+            var cur = parseInt(pagBox.getAttribute("data-current-page"), 10) || 1;
+            var tot = parseInt(pagBox.getAttribute("data-total-pages"), 10) || 1;
+            var maxOpt = Math.min(tot, 100);
+            for (var p = 1; p <= maxOpt; p++) {
+                var opt = document.createElement("option");
+                opt.value = p;
+                opt.textContent = lang === "en"
+                    ? ("Page " + p + " of " + tot)
+                    : ("Page n°" + p + " sur " + tot);
+                if (p === cur) opt.selected = true;
+                pagSelect.appendChild(opt);
+            }
+            pagSelect.addEventListener("change", function () {
+                var target = parseInt(this.value, 10);
+                if (!target) return;
+                var path = window.location.pathname.replace(/\/page\/\d+\/?$/, "");
+                if (path === "/" || path === "") {
+                    window.location.href = target === 1 ? "/" : ("/page/" + target);
+                } else {
+                    window.location.href = target === 1 ? path : (path.replace(/\/$/, "") + "/page/" + target);
+                }
+            });
+        }
+
+        /* 8. "Fais tourner ce Blog" Copy-Link Action */
+        var toast = document.getElementById("sky-toast");
+        var toastTimer = null;
+        function showToast(msg) {
+            if (!toast) return;
+            toast.textContent = msg;
+            toast.classList.add("show");
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(function () {
+                toast.classList.remove("show");
+            }, 2400);
+        }
+        document.querySelectorAll(".js-share-blog").forEach(function (link) {
+            link.addEventListener("click", function (e) {
+                e.preventDefault();
+                var url = window.location.origin + "/";
+                var msg = lang === "en" ? "Blog link copied!" : "Lien du Skyblog copié ! Fais tourner ★";
+                if (navigator.clipboard && navigator.clipboard.writeText) {
+                    navigator.clipboard.writeText(url).then(function () { showToast(msg); });
+                } else {
+                    showToast(url);
+                }
+            });
+        });
+
+        /* 9. Optional 2006 Nostalgic Sparkle Cursor Trail */
+        if (body.classList.contains("sparkle-on")) {
+            var glyphs = ["★", "✦", "✧", "·", "♥"];
+            var lastTick = 0;
+            document.addEventListener("mousemove", function (e) {
+                var now = Date.now();
+                if (now - lastTick < 55) return;
+                lastTick = now;
+                var s = document.createElement("span");
+                s.className = "sky-sparkle";
+                s.textContent = glyphs[Math.floor(Math.random() * glyphs.length)];
+                s.style.left = (e.clientX + 6) + "px";
+                s.style.top = (e.clientY + 6) + "px";
+                s.style.color = Math.random() > 0.5 ? "var(--sky-link)" : "var(--sky-accent)";
+                s.style.setProperty("--dx", (Math.random() * 24 - 12).toFixed(1) + "px");
+                s.style.setProperty("--dy", (12 + Math.random() * 18).toFixed(1) + "px");
+                document.body.appendChild(s);
+                setTimeout(function () { s.remove(); }, 760);
+            });
+        }
+    })();
+    </script>
+</body>
+</html>
