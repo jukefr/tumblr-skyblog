@@ -1,5 +1,9 @@
 # Tumblr Skyblog Theme
 
+[![Tumblr](https://img.shields.io/badge/Tumblr-Custom%20Theme-36465D?style=flat-square&logo=tumblr&logoColor=white)](https://github.com/jukefr/tumblr-skyblog/blob/main/skyblog-theme.html)
+![HTML/CSS](https://img.shields.io/badge/HTML%2FCSS-Single%20File-E34F26?style=flat-square&logo=html5&logoColor=white)
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-Support-FF5E5B?style=flat-square&logo=ko-fi&logoColor=white)](https://ko-fi.com/cmoswipe)
+
 A faithful retro Tumblr custom theme recreating the classic 2005–2008 **Skyblog / Skyrock.com** blog design (`tpl.css`, `tpl1.css`, `tpl14.css`, and Skyrock V4 `blogs/tpl.css`), with full support for modern Tumblr posts (including NPF photosets and reblog trails) and built-in Tumblr Customize panel options.
 
 ## Installation
